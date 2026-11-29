@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WikiLoom — 개인정보처리방침</title>
+<style>
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px; line-height: 1.75; }
+h1 { border-bottom: 1px solid #ccc4; padding-bottom: 8px; }
+h2 { margin-top: 32px; font-size: 1.15rem; }
+ul { padding-left: 20px; }
+a { color: #2b6cb0; }
+.lang-toggle { margin-bottom: 24px; font-size: 0.9rem; }
+.lang-toggle a { margin-right: 10px; }
+.callout { background: #2b6cb011; border-left: 3px solid #2b6cb0; padding: 12px 16px; border-radius: 4px; margin: 16px 0; }
+small { color: #888; }
+</style>
+</head>
+<body>
+<div class="lang-toggle"><strong>한국어</strong> | <a href="./privacy.en.html">English</a></div>
+<h1>WikiLoom 개인정보처리방침</h1>
+<div class="callout">WikiLoom은 로컬 우선 앱입니다. 개발자는 이 앱을 위한 서버를 운영하지 않고, 분석·원격 측정 정보를 수집하지 않으며, 사용자의 내용을 받지 않습니다. 사용자가 클라우드 AI 공급자를 연결하고 전송에 동의한 경우에만 내용이 PC 밖으로 나갑니다.</div>
+
+<h2>1. 개발자가 수집하는 정보</h2>
+<p>없습니다. 가입·로그인·분석·광고가 없습니다.</p>
+
+<h2>2. 사용자 PC에 저장되는 정보</h2>
+<ul>
+<li><strong>워크스페이스 폴더</strong>(사용자가 고른 폴더): 노트·위키 페이지·할 일·일정·결정·이력(<code>data/wiki.sqlite</code>), 가져온 파일과 녹음(<code>raw/</code>), 노트 첨부(<code>attachments/</code>), 전사와 전사용 음성(<code>derived/</code>), 백업과 내보내기. 앱은 이 폴더를 암호화하지 않으니 Windows 계정 보호나 BitLocker를 쓰십시오.</li>
+<li><strong>앱 데이터</strong>(<code>%LOCALAPPDATA%\WikiLoom\</code>): 설정(언어·테마·선택한 AI 엔진, 키 없음), 사용자가 입력한 API 키(Windows 데이터 보호로 현재 사용자 계정에 암호화), 오프라인 사용을 위한 마지막 Pro 확인 결과(암호화, 이 PC에 묶임), 오류 형식만 담은 오류 기록(내용 없음).</li>
+</ul>
+
+<h2>3. PC 밖으로 나가는 정보 — 사용자가 할 때만</h2>
+<ul>
+<li><strong>클라우드 AI 공급자(OpenAI·Anthropic API)</strong>: 사용자가 공급자를 고르고 본인 API 키를 넣고 동의 화면에 동의한 뒤에만. 정리 중인 노트나 전사 글, 관련 페이지의 짧은 발췌, 요청에 필요한 페이지 제목·결정이 그 공급자의 약관·처리방침에 따라 전송되고 사용량은 공급자가 사용자 계정에 청구합니다. 음성과 워크스페이스 전체는 보내지 않습니다. 노트별 AI 제외, 로컬 엔진으로 전환, 설정에서 동의 철회가 가능합니다.</li>
+<li><strong>Ollama</strong>: 기본은 이 PC 안(127.0.0.1)에서만. 다른 주소는 사용자가 확인한 뒤에만 씁니다.</li>
+<li><strong>음성 모델 내려받기</strong>: "모델 내려받기"를 누를 때만 앱에 표시된 모델 호스트로 일반 다운로드 요청을 보냅니다.</li>
+<li><strong>Microsoft Store</strong>: WikiLoom Pro 보유 여부를 Microsoft Store에 확인하고, 사용자가 구매를 고르면 Store 구매 창을 엽니다. 결제·계정 정보는 Microsoft가 처리하며 개발자는 받지 않습니다. <a href="https://privacy.microsoft.com">Microsoft 개인정보처리방침</a></li>
+</ul>
+<p>제3자 AI 공급자에게 보낸 정보는 개발자가 보거나 복구·삭제할 수 없으니 그 공급자의 방침을 확인하십시오.</p>
+
+<h2>4. 마이크와 시스템 소리</h2>
+<p>녹음은 사용자가 시작할 때만 시작하고, 녹음 중에는 항상 표시가 보입니다. 회의 녹음은 먼저 안내에 동의해야 하며, 법이 요구하는 경우 참석자에게 알리고 동의를 받는 것은 사용자의 책임입니다. 시스템 소리 녹음은 PC에서 나는 모든 소리를 담을 수 있습니다. 녹음은 PC에 남고 PC에서 전사됩니다.</p>
+
+<h2>5. 아동</h2>
+<p>이 앱은 만 13세 미만(또는 해당 국가의 최소 연령 미만) 아동을 대상으로 하지 않습니다.</p>
+
+<h2>6. 사용자의 선택과 삭제</h2>
+<p>모든 정보는 워크스페이스 폴더와 앱 데이터 폴더에 있습니다. 언제든 내보내기·백업·복원·삭제할 수 있고, 앱에서 영구 삭제할 범위를 직접 고를 수 있습니다. 앱을 제거하면 앱 데이터 폴더는 지워지지만 워크스페이스 폴더는 남습니다. 이미 제3자 AI 공급자에게 보낸 정보는 앱이 지우지 않습니다.</p>
+
+<h2>7. 변경</h2>
+<p>방침이 바뀌면 이 페이지와 시행일을 갱신하고, 중요한 변경은 앱의 새 기능 안내에 적습니다.</p>
+
+<h2>8. 문의</h2>
+<p>개발자: Blue Code (퍼블리셔: 수카버스)<br>이메일: digimaru@gmail.com<br>Microsoft Store ID: 9MZG2WMBX6B4</p>
+
+<p><a href="./index.html">&larr; WikiLoom</a></p>
+<p><small>시행일: 2026-11-29</small></p>
+</body>
+</html>

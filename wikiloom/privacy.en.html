@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WikiLoom — Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px; line-height: 1.75; }
+h1 { border-bottom: 1px solid #ccc4; padding-bottom: 8px; }
+h2 { margin-top: 32px; font-size: 1.15rem; }
+ul { padding-left: 20px; }
+a { color: #2b6cb0; }
+.lang-toggle { margin-bottom: 24px; font-size: 0.9rem; }
+.lang-toggle a { margin-right: 10px; }
+.callout { background: #2b6cb011; border-left: 3px solid #2b6cb0; padding: 12px 16px; border-radius: 4px; margin: 16px 0; }
+small { color: #888; }
+</style>
+</head>
+<body>
+<div class="lang-toggle"><a href="./privacy.ko.html">한국어</a> | <strong>English</strong></div>
+<h1>WikiLoom Privacy Policy</h1>
+<div class="callout">WikiLoom is a local-first app. The developer runs no servers for it, collects no analytics or telemetry, and never receives your content. Your content leaves your PC only if you connect a cloud AI provider and agree to send it.</div>
+
+<h2>1. Information collected by the developer</h2>
+<p>None. There is no sign-up, login, analytics or advertising.</p>
+
+<h2>2. Data stored on your PC</h2>
+<ul>
+<li><strong>Your workspace folder</strong> (a folder you choose): notes, wiki pages, tasks, events, decisions and history (<code>data/wiki.sqlite</code>), imported files and audio recordings (<code>raw/</code>), note attachments (<code>attachments/</code>), transcripts and audio prepared for transcription (<code>derived/</code>), backups and exports. The app does not encrypt this folder; use your Windows account protection or BitLocker.</li>
+<li><strong>App data</strong> under <code>%LOCALAPPDATA%\WikiLoom\</code>: settings (language, theme, chosen AI engine — no keys), API keys you enter (encrypted with Windows Data Protection for your Windows account), the last verified Pro status for offline use (encrypted and bound to this PC), and an error log that contains error types only, not your content.</li>
+</ul>
+
+<h2>3. Data sent off your PC — only by your action</h2>
+<ul>
+<li><strong>Cloud AI provider (OpenAI or Anthropic API)</strong>: only after you choose the provider, enter your own API key and accept the consent screen. The text of the note or transcript being organized, short excerpts of related pages and the page titles or decisions needed for the request are sent to that provider under its own terms and privacy policy, and usage is billed by the provider to your account. Audio and the whole workspace are never sent. You can exclude any note from AI, switch back to a local engine, or withdraw consent in Settings.</li>
+<li><strong>Ollama</strong>: by default only on this PC (127.0.0.1). A remote address is used only after you confirm it.</li>
+<li><strong>Speech model download</strong>: only when you press "Download model", a standard download request goes to the model host shown in the app.</li>
+<li><strong>Microsoft Store</strong>: the app asks the Microsoft Store whether your account owns WikiLoom Pro and opens the Store purchase window when you choose to buy. Payment and account data are handled by Microsoft and are not received by the developer. <a href="https://privacy.microsoft.com">Microsoft Privacy Statement</a></li>
+</ul>
+<p>The developer cannot see, recover or delete data you sent to a third-party AI provider; please refer to that provider's policy.</p>
+
+<h2>4. Microphone and system audio</h2>
+<p>Recording starts only when you start it. A recording indicator is always shown while recording. Meeting recording asks you to acknowledge a notice first; you are responsible for informing participants and obtaining consent where the law requires it. System-audio recording can capture any sound your PC plays. Recordings stay on your PC and are transcribed on your PC.</p>
+
+<h2>5. Children</h2>
+<p>The app is not directed at children under 13 (or the minimum age in your country).</p>
+
+<h2>6. Your choices and deleting data</h2>
+<p>All data is in your workspace folder and app data folder. You can export, back up, restore or delete it at any time, and choose exactly what a permanent delete removes in the app. Uninstalling removes the app data folder but not your workspace folder. Data already sent to a third-party AI provider is not removed by the app.</p>
+
+<h2>7. Changes</h2>
+<p>If this policy changes, this page and its effective date will be updated, and material changes will be described in the app's release notes.</p>
+
+<h2>8. Contact</h2>
+<p>Developer: Blue Code (publisher: 수카버스)<br>Email: digimaru@gmail.com<br>Microsoft Store ID: 9MZG2WMBX6B4</p>
+
+<p><a href="./index.html">&larr; WikiLoom</a></p>
+<p><small>Effective: 2026-11-29</small></p>
+</body>
+</html>
