@@ -20,7 +20,7 @@ small { color: #888; }
 <body>
 <div class="lang-toggle"><a href="./privacy.ko.html">한국어</a> | <strong>English</strong></div>
 <h1>WikiLoom Privacy Policy</h1>
-<div class="callout">WikiLoom is a local-first app. The developer runs no servers for it, collects no analytics or telemetry, and never receives your content. Your content leaves your PC only if you connect a cloud AI provider and agree to send it.</div>
+<div class="callout">WikiLoom is a local-first app. The developer runs no servers for it, collects no analytics or telemetry, and never receives your content. The built-in local AI runs entirely on your PC. Your content leaves your PC only if you connect a cloud AI provider and agree to send it, or turn on the external AI connection for an AI app on your PC.</div>
 
 <h2>1. Information collected by the developer</h2>
 <p>None. There is no sign-up, login, analytics or advertising.</p>
@@ -28,11 +28,13 @@ small { color: #888; }
 <h2>2. Data stored on your PC</h2>
 <ul>
 <li><strong>Your workspace folder</strong> (a folder you choose): notes, wiki pages, tasks, events, decisions and history (<code>data/wiki.sqlite</code>), imported files and audio recordings (<code>raw/</code>), note attachments (<code>attachments/</code>), transcripts and audio prepared for transcription (<code>derived/</code>), backups and exports. The app does not encrypt this folder; use your Windows account protection or BitLocker.</li>
-<li><strong>App data</strong> under <code>%LOCALAPPDATA%\WikiLoom\</code>: settings (language, theme, chosen AI engine — no keys), API keys you enter (encrypted with Windows Data Protection for your Windows account), the last verified Pro status for offline use (encrypted and bound to this PC), and an error log that contains error types only, not your content.</li>
+<li><strong>App data</strong> under <code>%LOCALAPPDATA%\WikiLoom\</code>: settings (language, theme, chosen AI engine — no keys), API keys you enter (encrypted with Windows Data Protection for your Windows account), the last verified Pro status for offline use (encrypted and bound to this PC), models for the built-in local AI that you chose to download (<code>models\llm\</code>), the external AI connection log (<code>mcp\audit.jsonl</code>, tool names and item IDs only), and an error log that contains error types only, not your content.</li>
 </ul>
 
 <h2>3. Data sent off your PC — only by your action</h2>
 <ul>
+<li><strong>Built-in local AI</strong>: organizing notes and answering questions with the built-in local AI happens entirely on your PC. The model runs in a separate background process that accepts connections only from this PC (127.0.0.1, with a key that changes every time it starts), and your notes, prompts and answers are not sent anywhere or logged. <strong>Model download</strong>: only after you choose a model and agree, the model file is downloaded from the publisher's official page on Hugging Face (<code>huggingface.co/Qwen</code>). As with any website, Hugging Face receives your IP address and standard request information for that download; no notes or personal data are sent. The file is checked against a fixed SHA-256 fingerprint and stored in the app data folder, and you can delete it in Settings. After the download it works offline.</li>
+<li><strong>External AI connection (MCP, WikiLoom Pro)</strong>: off by default. If you turn it on and an AI app on your PC that supports the Model Context Protocol calls WikiLoom, that app receives search results, notes, wiki pages, source excerpts, tasks and events from the one workspace you chose, within size limits. Notes and sources excluded from AI, knowledge derived from them, and items in the trash are never included. The connection runs locally: WikiLoom opens no network port and never receives your AI account. The AI app may send what it receives to its own AI service under that app's terms and privacy policy. Access is read-only by default; you choose the permission per workspace or turn it off in Settings, and every call is logged on your PC with tool names and item IDs only.</li>
 <li><strong>Cloud AI provider (OpenAI or Anthropic API)</strong>: only after you choose the provider, enter your own API key and accept the consent screen. The text of the note or transcript being organized, short excerpts of related pages and the page titles or decisions needed for the request are sent to that provider under its own terms and privacy policy, and usage is billed by the provider to your account. Audio and the whole workspace are never sent. You can exclude any note from AI, switch back to a local engine, or withdraw consent in Settings.</li>
 <li><strong>Ollama</strong>: by default only on this PC (127.0.0.1). A remote address is used only after you confirm it.</li>
 <li><strong>Speech model download</strong>: only when you press "Download model", a standard download request goes to the model host shown in the app.</li>
@@ -56,6 +58,6 @@ small { color: #888; }
 <p>Developer: Blue Code (publisher: 수카버스)<br>Email: digimaru@gmail.com<br>Microsoft Store ID: 9MZG2WMBX6B4</p>
 
 <p><a href="./index.html">&larr; WikiLoom</a></p>
-<p><small>Effective: 2026-11-29</small></p>
+<p><small>Effective: 2026-11-29 · Updated: 2026-12-02 (built-in local AI, external AI connection)</small></p>
 </body>
 </html>

@@ -20,7 +20,7 @@ small { color: #888; }
 <body>
 <div class="lang-toggle"><strong>한국어</strong> | <a href="./privacy.en.html">English</a></div>
 <h1>WikiLoom 개인정보처리방침</h1>
-<div class="callout">WikiLoom은 로컬 우선 앱입니다. 개발자는 이 앱을 위한 서버를 운영하지 않고, 분석·원격 측정 정보를 수집하지 않으며, 사용자의 내용을 받지 않습니다. 사용자가 클라우드 AI 공급자를 연결하고 전송에 동의한 경우에만 내용이 PC 밖으로 나갑니다.</div>
+<div class="callout">WikiLoom은 로컬 우선 앱입니다. 개발자는 이 앱을 위한 서버를 운영하지 않고, 분석·원격 측정 정보를 수집하지 않으며, 사용자의 내용을 받지 않습니다. 내장 로컬 AI는 모두 PC 안에서 동작합니다. 사용자가 클라우드 AI 공급자를 연결하고 전송에 동의했거나, PC의 AI 앱을 위한 외부 AI 연결을 켠 경우에만 내용이 PC 밖으로 나갑니다.</div>
 
 <h2>1. 개발자가 수집하는 정보</h2>
 <p>없습니다. 가입·로그인·분석·광고가 없습니다.</p>
@@ -28,11 +28,13 @@ small { color: #888; }
 <h2>2. 사용자 PC에 저장되는 정보</h2>
 <ul>
 <li><strong>워크스페이스 폴더</strong>(사용자가 고른 폴더): 노트·위키 페이지·할 일·일정·결정·이력(<code>data/wiki.sqlite</code>), 가져온 파일과 녹음(<code>raw/</code>), 노트 첨부(<code>attachments/</code>), 전사와 전사용 음성(<code>derived/</code>), 백업과 내보내기. 앱은 이 폴더를 암호화하지 않으니 Windows 계정 보호나 BitLocker를 쓰십시오.</li>
-<li><strong>앱 데이터</strong>(<code>%LOCALAPPDATA%\WikiLoom\</code>): 설정(언어·테마·선택한 AI 엔진, 키 없음), 사용자가 입력한 API 키(Windows 데이터 보호로 현재 사용자 계정에 암호화), 오프라인 사용을 위한 마지막 Pro 확인 결과(암호화, 이 PC에 묶임), 오류 형식만 담은 오류 기록(내용 없음).</li>
+<li><strong>앱 데이터</strong>(<code>%LOCALAPPDATA%\WikiLoom\</code>): 설정(언어·테마·선택한 AI 엔진, 키 없음), 사용자가 입력한 API 키(Windows 데이터 보호로 현재 사용자 계정에 암호화), 오프라인 사용을 위한 마지막 Pro 확인 결과(암호화, 이 PC에 묶임), 사용자가 내려받기로 고른 내장 로컬 AI 모델(<code>models\llm\</code>), 외부 AI 연결 기록(<code>mcp\audit.jsonl</code>, 도구 이름과 항목 ID만), 오류 형식만 담은 오류 기록(내용 없음).</li>
 </ul>
 
 <h2>3. PC 밖으로 나가는 정보 — 사용자가 할 때만</h2>
 <ul>
+<li><strong>내장 로컬 AI</strong>: 내장 로컬 AI로 노트를 정리하고 질문에 답하는 일은 모두 이 PC 안에서 이루어집니다. 모델은 이 PC에서 오는 연결만 받는 별도 백그라운드 프로세스(127.0.0.1, 실행할 때마다 바뀌는 키)에서 돌고, 노트·입력·답변은 어디로도 보내지 않으며 기록하지도 않습니다. <strong>모델 내려받기</strong>: 사용자가 모델을 고르고 동의한 뒤에만 Hugging Face의 배포자 공식 페이지(<code>huggingface.co/Qwen</code>)에서 모델 파일을 내려받습니다. 다른 웹사이트와 마찬가지로 Hugging Face는 이 다운로드의 IP 주소와 일반 요청 정보를 받습니다. 노트나 개인정보는 보내지 않습니다. 파일은 고정된 SHA-256 지문으로 확인한 뒤 앱 데이터 폴더에 저장되고 설정에서 언제든 지울 수 있습니다. 내려받은 뒤에는 오프라인으로 동작합니다.</li>
+<li><strong>외부 AI 연결(MCP, WikiLoom Pro)</strong>: 기본 꺼짐. 사용자가 켜고 이 PC의 AI 앱(Model Context Protocol을 지원하는 앱)이 WikiLoom을 부르면, 그 앱은 사용자가 고른 워크스페이스 하나의 검색 결과·노트·위키 페이지·원본 발췌·할 일·일정을 크기 제한 안에서 받습니다. AI 제외로 표시한 노트·원본, 그것에서 나온 지식, 휴지통 항목은 절대 포함하지 않습니다. 연결은 PC 안에서만 이루어지고(WikiLoom은 네트워크 포트를 열지 않으며 AI 계정을 받지 않음), 그 AI 앱이 받은 내용을 자기 AI 서비스로 보낼 수 있는데 이는 그 앱의 약관·처리방침을 따릅니다. 기본은 읽기 전용이며 워크스페이스별 권한 선택이나 끄기는 설정에서 할 수 있고, 모든 호출은 도구 이름과 항목 ID만 PC에 기록됩니다.</li>
 <li><strong>클라우드 AI 공급자(OpenAI·Anthropic API)</strong>: 사용자가 공급자를 고르고 본인 API 키를 넣고 동의 화면에 동의한 뒤에만. 정리 중인 노트나 전사 글, 관련 페이지의 짧은 발췌, 요청에 필요한 페이지 제목·결정이 그 공급자의 약관·처리방침에 따라 전송되고 사용량은 공급자가 사용자 계정에 청구합니다. 음성과 워크스페이스 전체는 보내지 않습니다. 노트별 AI 제외, 로컬 엔진으로 전환, 설정에서 동의 철회가 가능합니다.</li>
 <li><strong>Ollama</strong>: 기본은 이 PC 안(127.0.0.1)에서만. 다른 주소는 사용자가 확인한 뒤에만 씁니다.</li>
 <li><strong>음성 모델 내려받기</strong>: "모델 내려받기"를 누를 때만 앱에 표시된 모델 호스트로 일반 다운로드 요청을 보냅니다.</li>
@@ -56,6 +58,6 @@ small { color: #888; }
 <p>개발자: Blue Code (퍼블리셔: 수카버스)<br>이메일: digimaru@gmail.com<br>Microsoft Store ID: 9MZG2WMBX6B4</p>
 
 <p><a href="./index.html">&larr; WikiLoom</a></p>
-<p><small>시행일: 2026-11-29</small></p>
+<p><small>시행일: 2026-11-29 · 개정: 2026-12-02(내장 로컬 AI, 외부 AI 연결)</small></p>
 </body>
 </html>
