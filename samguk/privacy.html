@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>삼국지 덕력고사 — 개인정보처리방침 / Privacy Policy</title>
 <link rel="canonical" href="https://blue-code.github.io/legal/samguk/privacy.html">
-<meta name="description" content="삼국지 덕력고사 — 개인정보처리방침 / Privacy Policy — 1. 수집하는 정보 · 2. 수집하지 않는 정보">
+<meta name="description" content="삼국지 덕력고사 (iOS · Android) — 개인정보처리방침 / Privacy Policy — 수집하는 정보, 광고, 공개 순위표, 삭제 요청">
 <style>
 :root { color-scheme: light dark; }
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 40px 20px; line-height: 1.7; }
@@ -14,8 +14,9 @@ h2 { margin-top: 32px; }
 h3 { margin-top: 24px; color: #c8973a; }
 section { margin-bottom: 24px; }
 table { border-collapse: collapse; width: 100%; margin: 12px 0; }
-th, td { border: 1px solid #ccc4; padding: 8px 12px; text-align: left; }
+th, td { border: 1px solid #ccc4; padding: 8px 12px; text-align: left; vertical-align: top; }
 th { background: #c8973a22; }
+.table-wrap { overflow-x: auto; }
 .lang-toggle { margin-bottom: 24px; }
 .lang-toggle a { margin-right: 12px; color: #c8973a; }
 hr { border: none; border-top: 1px solid #ccc4; margin: 48px 0; }
@@ -35,46 +36,57 @@ small { color: #888; }
 <!-- =========== KOREAN =========== -->
 <section id="ko">
 <h1>개인정보처리방침 — 삼국지 덕력고사</h1>
-<p><small>최종 업데이트: 2026년 4월 29일</small></p>
+<p><small>최종 업데이트: 2026년 12월 4일 · 적용 대상: iOS 앱, Android 앱</small></p>
 
-<p>본 앱(이하 "삼국지 덕력고사")은 사용자의 개인정보를 소중히 여기며, 본 처리방침에 따라 투명하고 안전하게 처리합니다.</p>
+<p>본 앱(이하 "삼국지 덕력고사")은 사용자의 개인정보를 소중히 여기며, 본 처리방침에 따라 투명하고 안전하게 처리합니다. 앱에는 회원가입·로그인이 없고, 이름·이메일·전화번호를 묻지 않습니다.</p>
 
 <h2>1. 수집하는 정보</h2>
-<table>
-  <tr><th>항목</th><th>수집 시점</th><th>이용 목적</th><th>보유 기간</th></tr>
-  <tr><td>닉네임 (선택)</td><td>글로벌 랭킹 등록 시</td><td>랭킹 표시</td><td>사용자가 삭제 요청 시까지</td></tr>
-  <tr><td>국가/지역 (선택)</td><td>프로필 입력 시</td><td>국가별 랭킹 표시</td><td>기기 내 로컬 저장</td></tr>
-  <tr><td>점수·플레이 결과</td><td>퀴즈 종료 시</td><td>글로벌 랭킹 집계</td><td>랭킹 서버에 익명으로 보관</td></tr>
-  <tr><td>익명 플레이어 ID</td><td>최초 실행 시</td><td>점수 중복 등록 방지</td><td>앱 삭제 시 자동 폐기</td></tr>
-  <tr><td>광고 식별자 (IDFA)</td><td>광고 표시 시</td><td>광고 송출 (App Tracking Transparency 동의 시)</td><td>Google AdMob 정책에 따름</td></tr>
-  <tr><td>언어 설정</td><td>앱 사용 중</td><td>UI 언어 표시</td><td>기기 내 로컬 저장</td></tr>
-</table>
+<div class="table-wrap"><table>
+  <tr><th>항목</th><th>수집 시점</th><th>이용 목적</th><th>보관</th></tr>
+  <tr><td>닉네임(영웅 이름, 선택)</td><td>점수가 글로벌·오늘의 도전 순위표에 등록될 때</td><td>공개 순위표 표시</td><td>랭킹 서버. 삭제 요청 시까지</td></tr>
+  <tr><td>국가/지역(선택)</td><td>프로필에서 고를 때, 점수 등록 시 함께 전송</td><td>순위표의 국기 표시</td><td>기기 내 저장 + 랭킹 서버(순위 기록과 함께)</td></tr>
+  <tr><td>점수, 언어, 플랫폼(iOS/Android)</td><td>한 판이 끝날 때</td><td>순위 집계·표시</td><td>랭킹 서버. 삭제 요청 시까지</td></tr>
+  <tr><td>익명 플레이어 ID(앱이 만든 무작위 값)</td><td>처음 점수를 등록할 때</td><td>같은 사용자의 점수 중복 등록 방지</td><td>기기 내 저장(앱 삭제 시 폐기) + 랭킹 서버</td></tr>
+  <tr><td>IP 주소의 해시값(SHA-256)</td><td>점수 등록 시</td><td>도배·부정 제출 방지</td><td>약 10분 뒤 자동 삭제. 원래 IP 주소는 저장하지 않음</td></tr>
+  <tr><td>광고 식별자(iOS IDFA / Android 광고 ID)</td><td>광고 표시 시</td><td>광고 송출·측정·부정 방지</td><td>Google AdMob 정책에 따름</td></tr>
+  <tr><td>언어 설정, 최고 점수, 진행도, 오답 목록, 광고 제거 구매 여부</td><td>앱 사용 중</td><td>앱 기능</td><td>기기 내에만 저장(서버로 보내지 않음)</td></tr>
+</table></div>
 
 <h2>2. 수집하지 않는 정보</h2>
 <ul>
-  <li>이름, 이메일, 전화번호 등 개인 식별 정보</li>
-  <li>위치 정보, 연락처, 캘린더, 사진 등 기기 데이터</li>
-  <li>건강·금융 등 민감 정보</li>
+  <li>실명, 이메일, 전화번호 등 연락처 정보, 계정 정보</li>
+  <li>GPS 등 정밀 위치, 연락처, 캘린더, 사진 등 기기 데이터 — 앱은 위치 권한을 요청하지 않습니다(광고 SDK의 대략적 위치 추정은 3항 참고)</li>
+  <li>결제 정보 — 인앱 결제는 Apple App Store 또는 Google Play가 처리하며, 개발자는 카드·결제 정보를 받지 않습니다</li>
 </ul>
 
 <h2>3. 광고에 관하여</h2>
-<p>본 앱은 Google AdMob의 배너 및 전면 광고를 표시합니다. 광고 사업자는 사용자의 광고 식별자(IDFA)를 사용해 맞춤형 광고를 송출할 수 있으며, iOS의 App Tracking Transparency에 동의하지 않은 경우 비맞춤형 광고만 표시됩니다.</p>
+<p>본 앱은 Google AdMob의 배너·전면 광고와, 사용자가 원할 때만 보는 보상형 광고(오답 2개 지우기·콤보 되살리기·점수 2배)를 표시합니다. '광고 제거'를 구매하면 배너·전면 광고가 사라지며, 보상형 광고는 원할 때 계속 쓸 수 있습니다.</p>
+<p>Google AdMob은 광고 제공·측정·부정 방지를 위해 광고 식별자, IP 주소(이를 통한 대략적 위치), 기기 정보, 광고 노출·탭 같은 상호작용, 진단 정보를 수집할 수 있습니다.</p>
+<ul>
+  <li><strong>iOS:</strong> App Tracking Transparency(추적 허용)에 동의한 경우에만 IDFA가 맞춤형 광고에 쓰이며, 동의하지 않으면 비맞춤형 광고가 표시됩니다.</li>
+  <li><strong>Android:</strong> Android 광고 ID가 사용됩니다. 기기 설정에서 광고 ID를 삭제하거나 재설정할 수 있습니다(6항).</li>
+  <li><strong>유럽경제지역(EEA)·영국·스위스:</strong> Google의 동의 관리 도구로 광고 동의 여부를 묻고, 그 선택에 따라 광고를 표시합니다.</li>
+</ul>
 
-<h2>4. 글로벌 랭킹 시스템</h2>
-<p>사용자가 글로벌 랭킹에 점수를 등록할 때, 닉네임(선택)·점수·언어·익명 플레이어 ID가 랭킹 서버로 전송됩니다. 닉네임을 입력하지 않으면 익명으로 등록됩니다.</p>
+<h2>4. 공개 순위표</h2>
+<p>한 판이 끝나면 닉네임·점수·국가/지역(국기)·언어·플랫폼·익명 플레이어 ID가 랭킹 서버로 전송됩니다. <strong>닉네임, 국기, 점수는 앱과 웹의 공개 순위표에 누구나 볼 수 있게 표시됩니다.</strong> 오늘의 도전 점수도 같은 방식으로 날짜별 순위표에 저장됩니다. 닉네임을 정하지 않으면 무작위로 만든 이름이 표시됩니다. 실명 등 본인을 알아볼 수 있는 이름은 닉네임으로 쓰지 마세요.</p>
+<p>욕설·비하 표현이 든 닉네임은 앱과 서버에서 등록을 거부합니다. 그래도 부적절한 닉네임을 발견하면 아래 문의 이메일로 신고해 주세요. 확인 후 삭제합니다.</p>
 
 <h2>5. 제3자 서비스</h2>
 <ul>
-  <li><strong>Google AdMob</strong> — 광고 송출 (<a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>)</li>
-  <li><strong>Apple Game Center</strong> — 업적 및 리더보드 (<a href="https://www.apple.com/legal/privacy/" target="_blank">Apple 개인정보처리방침</a>)</li>
-  <li><strong>Cloudflare Workers</strong> — 글로벌 랭킹 서버 호스팅 (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare 개인정보처리방침</a>)</li>
+  <li><strong>Google AdMob</strong> — 광고 송출 (<a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/partner-sites" target="_blank">Google이 파트너 앱의 정보를 사용하는 방법</a>)</li>
+  <li><strong>Cloudflare Workers</strong> — 순위표 서버 호스팅 (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare 개인정보처리방침</a>)</li>
+  <li><strong>Apple App Store / Google Play</strong> — 인앱 결제 처리</li>
+  <li><strong>Google Fonts</strong> — 화면 글꼴 내려받기(이 과정에서 IP 주소가 Google에 전달될 수 있음)</li>
 </ul>
+<p>개발자는 수집한 정보를 판매하지 않으며, 위 서비스 제공 외의 목적으로 제3자에게 제공하지 않습니다. 앱은 Apple Game Center·Google Play 게임즈를 사용하지 않습니다.</p>
 
 <h2>6. 사용자의 권리</h2>
 <ul>
-  <li>앱 삭제로 모든 로컬 데이터 즉시 제거</li>
-  <li>iOS 설정에서 광고 추적 허용 거부</li>
-  <li>닉네임 삭제 요청 (아래 문의 이메일)</li>
+  <li><strong>기기 데이터 삭제:</strong> 앱을 삭제하면 기기에 저장된 모든 데이터가 즉시 지워집니다.</li>
+  <li><strong>순위표 기록 삭제:</strong> 아래 이메일로 요청해 주세요. 계정이 없어 본인 확인 수단이 닉네임뿐이므로, <em>닉네임과 대략적인 등록 날짜·점수</em>를 함께 적어 주시면 해당 기록을 삭제합니다.</li>
+  <li><strong>iOS 광고 추적 거부:</strong> 설정 › 개인정보 보호 및 보안 › 추적에서 앱의 추적 허용을 끕니다.</li>
+  <li><strong>Android 광고 ID:</strong> 설정 › 개인정보 보호(또는 Google) › 광고에서 광고 ID를 삭제하거나 재설정합니다.</li>
   <li>본 처리방침에 대한 문의</li>
 </ul>
 
@@ -85,7 +97,7 @@ small { color: #888; }
 <p>본 처리방침이 변경될 경우 본 페이지에서 공지합니다. 주요 변경 시 앱 내 알림으로도 안내합니다.</p>
 
 <h2>9. 문의</h2>
-<p>본 처리방침에 대한 문의는 <a href="mailto:fly2xo@gmail.com">fly2xo@gmail.com</a> 으로 연락주세요.</p>
+<p>문의·삭제 요청·부적절한 닉네임 신고: <a href="mailto:fly2xo@gmail.com">fly2xo@gmail.com</a></p>
 </section>
 
 <hr>
@@ -93,46 +105,57 @@ small { color: #888; }
 <!-- =========== ENGLISH =========== -->
 <section id="en">
 <h1>Privacy Policy — Three Kingdoms Quiz</h1>
-<p><small>Last updated: April 29, 2026</small></p>
+<p><small>Last updated: December 4, 2026 · Applies to: iOS app, Android app</small></p>
 
-<p>This app ("Three Kingdoms Quiz") values your privacy and handles your information transparently and securely as described below.</p>
+<p>This app ("Three Kingdoms Quiz") values your privacy and handles your information transparently and securely as described below. The app has no sign-up or login and never asks for your name, email or phone number.</p>
 
 <h2>1. Information We Collect</h2>
-<table>
-  <tr><th>Type</th><th>When</th><th>Purpose</th><th>Retention</th></tr>
-  <tr><td>Nickname (optional)</td><td>On global ranking submission</td><td>Display in leaderboard</td><td>Until user requests deletion</td></tr>
-  <tr><td>Country/region (optional)</td><td>On profile entry</td><td>Country-specific ranking</td><td>Local on device</td></tr>
-  <tr><td>Score and quiz results</td><td>On quiz completion</td><td>Global ranking aggregation</td><td>Anonymously on ranking server</td></tr>
-  <tr><td>Anonymous player ID</td><td>On first launch</td><td>Prevent duplicate submissions</td><td>Discarded on app removal</td></tr>
-  <tr><td>Advertising identifier (IDFA)</td><td>On ad display</td><td>Ad delivery (only with App Tracking Transparency consent)</td><td>Per Google AdMob policy</td></tr>
-  <tr><td>Language preference</td><td>During app use</td><td>UI localization</td><td>Local on device</td></tr>
-</table>
+<div class="table-wrap"><table>
+  <tr><th>Type</th><th>When</th><th>Purpose</th><th>Storage</th></tr>
+  <tr><td>Nickname (hero name, optional)</td><td>When a score is posted to the global or daily ranking</td><td>Shown on the public leaderboard</td><td>Ranking server, until you request deletion</td></tr>
+  <tr><td>Country/region (optional)</td><td>Chosen in your profile; sent with each score</td><td>Flag shown on the leaderboard</td><td>On device + ranking server (with the ranking entry)</td></tr>
+  <tr><td>Score, language, platform (iOS/Android)</td><td>At the end of a game</td><td>Ranking calculation and display</td><td>Ranking server, until you request deletion</td></tr>
+  <tr><td>Anonymous player ID (random value made by the app)</td><td>On your first score submission</td><td>Prevent duplicate entries for the same player</td><td>On device (removed with the app) + ranking server</td></tr>
+  <tr><td>Hashed IP address (SHA-256)</td><td>On score submission</td><td>Spam and abuse prevention</td><td>Deleted automatically after about 10 minutes; the raw IP address is never stored</td></tr>
+  <tr><td>Advertising identifier (iOS IDFA / Android advertising ID)</td><td>When ads are shown</td><td>Ad delivery, measurement and fraud prevention</td><td>Per Google AdMob policy</td></tr>
+  <tr><td>Language setting, best score, progress, wrong-answer list, Remove Ads status</td><td>During app use</td><td>App features</td><td>On device only (never sent to our server)</td></tr>
+</table></div>
 
 <h2>2. Information We Do NOT Collect</h2>
 <ul>
-  <li>Personal identifiers: name, email, phone</li>
-  <li>Device data: location, contacts, calendar, photos</li>
-  <li>Sensitive data: health, financial</li>
+  <li>Real name, email, phone number or other contact or account details</li>
+  <li>Precise (GPS) location, contacts, calendar, photos or other device data — the app does not request location permission (see section 3 for the ad SDK's approximate location)</li>
+  <li>Payment details — in-app purchases are processed by the Apple App Store or Google Play; we never receive card or payment information</li>
 </ul>
 
 <h2>3. Advertising</h2>
-<p>This app displays banner and interstitial ads via Google AdMob. Advertisers may use your advertising identifier (IDFA) to deliver personalized ads. If you decline App Tracking Transparency on iOS, only non-personalized ads will be shown.</p>
+<p>This app shows banner and interstitial ads from Google AdMob, plus optional rewarded ads you choose to watch (remove two wrong answers, revive a combo, double your score). Buying "Remove Ads" removes banner and interstitial ads; rewarded ads stay available whenever you want them.</p>
+<p>Google AdMob may collect your advertising identifier, IP address (and an approximate location derived from it), device information, ad interactions such as views and taps, and diagnostic data to deliver and measure ads and prevent fraud.</p>
+<ul>
+  <li><strong>iOS:</strong> the IDFA is used for personalized ads only if you allow App Tracking Transparency; otherwise only non-personalized ads are shown.</li>
+  <li><strong>Android:</strong> the Android advertising ID is used. You can delete or reset it in your device settings (section 6).</li>
+  <li><strong>EEA, UK and Switzerland:</strong> we ask for your ad consent through Google's consent management tool and serve ads according to your choice.</li>
+</ul>
 
-<h2>4. Global Ranking System</h2>
-<p>When you submit a score to the global ranking, your nickname (optional), score, language, and anonymous player ID are sent to our ranking server. If no nickname is provided, the entry is anonymous.</p>
+<h2>4. Public Leaderboard</h2>
+<p>At the end of a game, your nickname, score, country/region (flag), language, platform and anonymous player ID are sent to our ranking server. <strong>Your nickname, flag and score are shown publicly on the in-app and web leaderboards.</strong> Daily Challenge scores are stored the same way on a per-day leaderboard. If you don't set a nickname, a randomly generated name is shown. Please don't use your real name or anything that identifies you as a nickname.</p>
+<p>Nicknames containing profanity or slurs are rejected by both the app and the server. If you still see an inappropriate nickname, please report it to the email below and we will remove it after review.</p>
 
 <h2>5. Third-Party Services</h2>
 <ul>
-  <li><strong>Google AdMob</strong> — Ad delivery (<a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>)</li>
-  <li><strong>Apple Game Center</strong> — Achievements and leaderboard (<a href="https://www.apple.com/legal/privacy/" target="_blank">Apple Privacy Policy</a>)</li>
-  <li><strong>Cloudflare Workers</strong> — Global ranking server hosting (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare Privacy Policy</a>)</li>
+  <li><strong>Google AdMob</strong> — Ad delivery (<a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites" target="_blank">How Google uses information from partner apps</a>)</li>
+  <li><strong>Cloudflare Workers</strong> — Leaderboard server hosting (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare Privacy Policy</a>)</li>
+  <li><strong>Apple App Store / Google Play</strong> — In-app purchase processing</li>
+  <li><strong>Google Fonts</strong> — Font downloads (your IP address may reach Google in the process)</li>
 </ul>
+<p>We do not sell your information and do not share it with third parties except to provide the services above. The app does not use Apple Game Center or Google Play Games.</p>
 
 <h2>6. Your Rights</h2>
 <ul>
-  <li>Delete the app to remove all local data instantly</li>
-  <li>Decline ad tracking in iOS Settings</li>
-  <li>Request nickname deletion (via contact email below)</li>
+  <li><strong>Delete on-device data:</strong> deleting the app removes all data stored on your device immediately.</li>
+  <li><strong>Delete leaderboard entries:</strong> email us at the address below. As there are no accounts, your nickname is the only way to identify your entries, so please include <em>your nickname and the approximate date and score</em>, and we will delete those entries.</li>
+  <li><strong>iOS ad tracking:</strong> Settings › Privacy &amp; Security › Tracking, then turn off tracking for the app.</li>
+  <li><strong>Android advertising ID:</strong> Settings › Privacy (or Google) › Ads, then delete or reset your advertising ID.</li>
   <li>Contact us with privacy questions</li>
 </ul>
 
@@ -143,54 +166,65 @@ small { color: #888; }
 <p>Updates to this policy will be posted here. Material changes will also be announced in-app.</p>
 
 <h2>9. Contact</h2>
-<p>Questions about this policy: <a href="mailto:fly2xo@gmail.com">fly2xo@gmail.com</a></p>
+<p>Questions, deletion requests and reports of inappropriate nicknames: <a href="mailto:fly2xo@gmail.com">fly2xo@gmail.com</a></p>
 </section>
 
 <hr>
 
 <!-- =========== JAPANESE =========== -->
 <section id="ja">
-<h1>プライバシーポリシー — 三国志マスター</h1>
-<p><small>最終更新: 2026年4月29日</small></p>
+<h1>プライバシーポリシー — 三国志英雄検定(三国志マスター)</h1>
+<p><small>最終更新: 2026年12月4日 · 対象: iOSアプリ、Androidアプリ</small></p>
 
-<p>本アプリ(以下「三国志マスター」)はユーザーのプライバシーを尊重し、本ポリシーに従って情報を透明かつ安全に取り扱います。</p>
+<p>本アプリ(以下「三国志英雄検定」)はユーザーのプライバシーを尊重し、本ポリシーに従って情報を透明かつ安全に取り扱います。本アプリには会員登録・ログインがなく、氏名・メールアドレス・電話番号を尋ねることはありません。</p>
 
 <h2>1. 収集する情報</h2>
-<table>
-  <tr><th>項目</th><th>取得時点</th><th>利用目的</th><th>保持期間</th></tr>
-  <tr><td>ニックネーム(任意)</td><td>グローバルランキング登録時</td><td>ランキング表示</td><td>ユーザーが削除を要請するまで</td></tr>
-  <tr><td>国・地域(任意)</td><td>プロフィール入力時</td><td>国別ランキング表示</td><td>端末内ローカル保存</td></tr>
-  <tr><td>スコア・プレイ結果</td><td>クイズ終了時</td><td>グローバルランキング集計</td><td>ランキングサーバーに匿名保存</td></tr>
-  <tr><td>匿名プレイヤーID</td><td>初回起動時</td><td>重複登録防止</td><td>アプリ削除時に自動破棄</td></tr>
-  <tr><td>広告識別子(IDFA)</td><td>広告表示時</td><td>広告配信(App Tracking Transparency同意時のみ)</td><td>Google AdMobの方針に準ずる</td></tr>
-  <tr><td>言語設定</td><td>アプリ使用中</td><td>UI言語表示</td><td>端末内ローカル保存</td></tr>
-</table>
+<div class="table-wrap"><table>
+  <tr><th>項目</th><th>取得時点</th><th>利用目的</th><th>保存</th></tr>
+  <tr><td>ニックネーム(英雄名、任意)</td><td>スコアがグローバル/今日のチャレンジのランキングに登録されるとき</td><td>公開ランキングへの表示</td><td>ランキングサーバー。削除要請まで</td></tr>
+  <tr><td>国・地域(任意)</td><td>プロフィールで選択時。スコア登録時に送信</td><td>ランキングの国旗表示</td><td>端末内 + ランキングサーバー(ランキング記録と共に)</td></tr>
+  <tr><td>スコア、言語、プラットフォーム(iOS/Android)</td><td>1プレイ終了時</td><td>ランキングの集計・表示</td><td>ランキングサーバー。削除要請まで</td></tr>
+  <tr><td>匿名プレイヤーID(アプリが作る無作為な値)</td><td>初めてスコアを登録するとき</td><td>同じユーザーの重複登録防止</td><td>端末内(アプリ削除で破棄) + ランキングサーバー</td></tr>
+  <tr><td>IPアドレスのハッシュ値(SHA-256)</td><td>スコア登録時</td><td>連続投稿・不正送信の防止</td><td>約10分後に自動削除。元のIPアドレスは保存しません</td></tr>
+  <tr><td>広告識別子(iOS IDFA / Android 広告ID)</td><td>広告表示時</td><td>広告配信・効果測定・不正防止</td><td>Google AdMobの方針に準ずる</td></tr>
+  <tr><td>言語設定、最高スコア、進行度、間違いリスト、広告削除の購入状態</td><td>アプリ使用中</td><td>アプリの機能</td><td>端末内のみ(サーバーへ送信しません)</td></tr>
+</table></div>
 
 <h2>2. 収集しない情報</h2>
 <ul>
-  <li>氏名、メール、電話番号などの個人識別情報</li>
-  <li>位置情報、連絡先、カレンダー、写真等のデバイスデータ</li>
-  <li>健康・金融等の機微情報</li>
+  <li>氏名、メールアドレス、電話番号などの連絡先・アカウント情報</li>
+  <li>GPSなどの正確な位置情報、連絡先、カレンダー、写真などのデバイスデータ — 本アプリは位置情報の権限を求めません(広告SDKによるおおよその位置の推定は第3項を参照)</li>
+  <li>決済情報 — アプリ内課金はApple App StoreまたはGoogle Playが処理し、開発者がカード・決済情報を受け取ることはありません</li>
 </ul>
 
 <h2>3. 広告について</h2>
-<p>本アプリはGoogle AdMobによるバナー広告と全画面広告を表示します。広告事業者は広告識別子(IDFA)を用いてパーソナライズ広告を配信する場合があります。iOSのApp Tracking Transparencyに同意しない場合は、非パーソナライズ広告のみが表示されます。</p>
+<p>本アプリはGoogle AdMobのバナー広告・全画面広告と、ユーザーが希望する場合にのみ視聴するリワード広告(誤答2つを消す・コンボ復活・スコア2倍)を表示します。「広告を削除」を購入するとバナー広告と全画面広告は表示されなくなり、リワード広告は引き続き任意で利用できます。</p>
+<p>Google AdMobは、広告の配信・効果測定・不正防止のために、広告識別子、IPアドレス(およびそこから推定されるおおよその位置)、デバイス情報、広告の表示・タップなどの操作、診断情報を収集する場合があります。</p>
+<ul>
+  <li><strong>iOS:</strong> App Tracking Transparency(トラッキング許可)に同意した場合のみIDFAがパーソナライズ広告に使われ、同意しない場合は非パーソナライズ広告のみが表示されます。</li>
+  <li><strong>Android:</strong> Android 広告IDが使われます。端末の設定で広告IDを削除またはリセットできます(第6項)。</li>
+  <li><strong>欧州経済領域(EEA)・英国・スイス:</strong> Googleの同意管理ツールで広告への同意を確認し、その選択に従って広告を表示します。</li>
+</ul>
 
-<h2>4. グローバルランキング</h2>
-<p>グローバルランキングにスコアを登録する際、ニックネーム(任意)・スコア・言語・匿名プレイヤーIDがランキングサーバーへ送信されます。ニックネームを入力しない場合は匿名で登録されます。</p>
+<h2>4. 公開ランキング</h2>
+<p>1プレイが終わると、ニックネーム・スコア・国・地域(国旗)・言語・プラットフォーム・匿名プレイヤーIDがランキングサーバーへ送信されます。<strong>ニックネーム、国旗、スコアはアプリとウェブの公開ランキングで誰でも見られる形で表示されます。</strong>今日のチャレンジのスコアも同じ方法で日付別ランキングに保存されます。ニックネームを設定しない場合は、無作為に作られた名前が表示されます。本名など本人を特定できる名前はニックネームに使わないでください。</p>
+<p>暴言・差別表現を含むニックネームは、アプリとサーバーの両方で登録を拒否します。それでも不適切なニックネームを見つけた場合は、下記のお問い合わせ先へご報告ください。確認のうえ削除します。</p>
 
 <h2>5. 第三者サービス</h2>
 <ul>
-  <li><strong>Google AdMob</strong> — 広告配信 (<a href="https://policies.google.com/privacy" target="_blank">Googleプライバシーポリシー</a>)</li>
-  <li><strong>Apple Game Center</strong> — 実績とリーダーボード (<a href="https://www.apple.com/legal/privacy/" target="_blank">Appleプライバシーポリシー</a>)</li>
-  <li><strong>Cloudflare Workers</strong> — グローバルランキングサーバー (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflareプライバシーポリシー</a>)</li>
+  <li><strong>Google AdMob</strong> — 広告配信 (<a href="https://policies.google.com/privacy" target="_blank">Googleプライバシーポリシー</a>、<a href="https://policies.google.com/technologies/partner-sites" target="_blank">Googleによるパートナーアプリの情報の使用</a>)</li>
+  <li><strong>Cloudflare Workers</strong> — ランキングサーバーのホスティング (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflareプライバシーポリシー</a>)</li>
+  <li><strong>Apple App Store / Google Play</strong> — アプリ内課金の処理</li>
+  <li><strong>Google Fonts</strong> — フォントのダウンロード(その際IPアドレスがGoogleに送られる場合があります)</li>
 </ul>
+<p>開発者は収集した情報を販売せず、上記サービスの提供以外の目的で第三者に提供しません。本アプリはApple Game Center・Google Play ゲームズを使用していません。</p>
 
 <h2>6. ユーザーの権利</h2>
 <ul>
-  <li>アプリ削除ですべてのローカルデータを即時削除</li>
-  <li>iOS設定で広告トラッキングを拒否</li>
-  <li>ニックネームの削除要請(下記お問い合わせ先)</li>
+  <li><strong>端末内データの削除:</strong> アプリを削除すると、端末に保存されたすべてのデータが直ちに削除されます。</li>
+  <li><strong>ランキング記録の削除:</strong> 下記メールでご依頼ください。アカウントがなく本人確認の手段がニックネームのみのため、<em>ニックネームとおおよその登録日・スコア</em>を記載していただければ該当記録を削除します。</li>
+  <li><strong>iOSの広告トラッキング拒否:</strong> 設定 › プライバシーとセキュリティ › トラッキング で本アプリの許可をオフにします。</li>
+  <li><strong>Androidの広告ID:</strong> 設定 › プライバシー(または Google) › 広告 で広告IDを削除またはリセットします。</li>
   <li>本ポリシーに関するお問い合わせ</li>
 </ul>
 
@@ -201,54 +235,65 @@ small { color: #888; }
 <p>ポリシーの変更は本ページで告知します。重要な変更はアプリ内通知でも案内します。</p>
 
 <h2>9. お問い合わせ</h2>
-<p>本ポリシーに関するお問い合わせ: <a href="mailto:fly2xo@gmail.com">fly2xo@gmail.com</a></p>
+<p>お問い合わせ・削除依頼・不適切なニックネームの報告: <a href="mailto:fly2xo@gmail.com">fly2xo@gmail.com</a></p>
 </section>
 
 <hr>
 
 <!-- =========== CHINESE =========== -->
 <section id="zh">
-<h1>隐私政策 — 三国志大师</h1>
-<p><small>最后更新:2026年4月29日</small></p>
+<h1>隐私政策 — 三国英雄试炼(三国志大师)</h1>
+<p><small>最后更新:2026年12月4日 · 适用于:iOS 应用、Android 应用</small></p>
 
-<p>本应用(以下简称"三国志大师")重视您的隐私,按照本政策透明、安全地处理您的信息。</p>
+<p>本应用(以下简称"三国英雄试炼")重视您的隐私,按照本政策透明、安全地处理您的信息。本应用没有注册或登录,也不会询问您的姓名、邮箱或电话号码。</p>
 
 <h2>1. 我们收集的信息</h2>
-<table>
-  <tr><th>类别</th><th>收集时机</th><th>用途</th><th>保留期限</th></tr>
-  <tr><td>昵称(可选)</td><td>提交全球排行时</td><td>排行榜展示</td><td>直至用户请求删除</td></tr>
-  <tr><td>国家/地区(可选)</td><td>填写个人资料时</td><td>按国家排行展示</td><td>本地存储于设备</td></tr>
-  <tr><td>分数与答题结果</td><td>测验结束时</td><td>全球排行聚合</td><td>在排行服务器匿名保存</td></tr>
-  <tr><td>匿名玩家ID</td><td>首次启动时</td><td>防止重复提交</td><td>卸载应用时自动销毁</td></tr>
-  <tr><td>广告标识符(IDFA)</td><td>展示广告时</td><td>广告投放(仅在同意App Tracking Transparency时)</td><td>遵循 Google AdMob 政策</td></tr>
-  <tr><td>语言设置</td><td>使用应用期间</td><td>界面语言显示</td><td>本地存储于设备</td></tr>
-</table>
+<div class="table-wrap"><table>
+  <tr><th>类别</th><th>收集时机</th><th>用途</th><th>保存</th></tr>
+  <tr><td>昵称(英雄名,可选)</td><td>分数登记到全球排行或今日挑战排行时</td><td>在公开排行榜上显示</td><td>排行服务器,直至您请求删除</td></tr>
+  <tr><td>国家/地区(可选)</td><td>在个人资料中选择时;登记分数时一并发送</td><td>排行榜上的国旗显示</td><td>设备本地 + 排行服务器(随排行记录保存)</td></tr>
+  <tr><td>分数、语言、平台(iOS/Android)</td><td>一局结束时</td><td>排名统计与显示</td><td>排行服务器,直至您请求删除</td></tr>
+  <tr><td>匿名玩家ID(应用生成的随机值)</td><td>首次登记分数时</td><td>防止同一玩家重复登记</td><td>设备本地(卸载应用即销毁) + 排行服务器</td></tr>
+  <tr><td>IP 地址的哈希值(SHA-256)</td><td>登记分数时</td><td>防止刷分和恶意提交</td><td>约10分钟后自动删除;不保存原始 IP 地址</td></tr>
+  <tr><td>广告标识符(iOS IDFA / Android 广告 ID)</td><td>展示广告时</td><td>广告投放、效果衡量与防欺诈</td><td>遵循 Google AdMob 政策</td></tr>
+  <tr><td>语言设置、最高分、进度、错题列表、移除广告的购买状态</td><td>使用应用期间</td><td>应用功能</td><td>仅保存在设备本地(不发送到服务器)</td></tr>
+</table></div>
 
 <h2>2. 我们不收集的信息</h2>
 <ul>
-  <li>姓名、邮箱、电话等个人识别信息</li>
-  <li>位置、通讯录、日历、照片等设备数据</li>
-  <li>健康、金融等敏感信息</li>
+  <li>真实姓名、邮箱、电话号码等联系信息或账户信息</li>
+  <li>GPS 等精确位置、通讯录、日历、照片等设备数据 — 本应用不申请位置权限(广告 SDK 推断的大致位置见第3条)</li>
+  <li>支付信息 — 应用内购买由 Apple App Store 或 Google Play 处理,开发者不会收到银行卡或支付信息</li>
 </ul>
 
 <h2>3. 关于广告</h2>
-<p>本应用通过 Google AdMob 展示横幅与插页广告。广告商可能使用您的广告标识符(IDFA)投放个性化广告。在 iOS 上若拒绝 App Tracking Transparency,则仅展示非个性化广告。</p>
+<p>本应用展示 Google AdMob 的横幅广告、插页广告,以及仅在您愿意时观看的激励广告(排除 2 个错误选项、恢复连击、分数翻倍)。购买"移除广告"后将不再显示横幅和插页广告,激励广告仍可按需使用。</p>
+<p>Google AdMob 可能会为投放和衡量广告、防止欺诈而收集广告标识符、IP 地址(及据此推断的大致位置)、设备信息、广告展示与点击等互动以及诊断信息。</p>
+<ul>
+  <li><strong>iOS:</strong>仅在您同意 App Tracking Transparency(允许跟踪)时,IDFA 才会用于个性化广告;否则仅展示非个性化广告。</li>
+  <li><strong>Android:</strong>使用 Android 广告 ID。您可以在设备设置中删除或重置广告 ID(第6条)。</li>
+  <li><strong>欧洲经济区(EEA)、英国、瑞士:</strong>我们通过 Google 的同意管理工具征求您的广告同意,并按您的选择展示广告。</li>
+</ul>
 
-<h2>4. 全球排行系统</h2>
-<p>提交分数到全球排行时,您的昵称(可选)、分数、语言与匿名玩家ID将发送至排行服务器。未填写昵称则匿名登记。</p>
+<h2>4. 公开排行榜</h2>
+<p>一局结束后,您的昵称、分数、国家/地区(国旗)、语言、平台和匿名玩家ID会发送到排行服务器。<strong>昵称、国旗和分数会在应用内及网页的公开排行榜上向所有人展示。</strong>今日挑战的分数也以同样方式保存在按日期划分的排行榜中。未设置昵称时,将显示随机生成的名称。请不要使用真实姓名等可识别您身份的名称作为昵称。</p>
+<p>含有辱骂或歧视用语的昵称会被应用和服务器拒绝登记。如果仍发现不当昵称,请通过下方联系邮箱举报,我们核实后会删除。</p>
 
 <h2>5. 第三方服务</h2>
 <ul>
-  <li><strong>Google AdMob</strong> — 广告投放 (<a href="https://policies.google.com/privacy" target="_blank">Google 隐私政策</a>)</li>
-  <li><strong>Apple Game Center</strong> — 成就与排行榜 (<a href="https://www.apple.com/legal/privacy/" target="_blank">Apple 隐私政策</a>)</li>
-  <li><strong>Cloudflare Workers</strong> — 全球排行服务器托管 (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare 隐私政策</a>)</li>
+  <li><strong>Google AdMob</strong> — 广告投放 (<a href="https://policies.google.com/privacy" target="_blank">Google 隐私政策</a>、<a href="https://policies.google.com/technologies/partner-sites" target="_blank">Google 如何使用合作伙伴应用的信息</a>)</li>
+  <li><strong>Cloudflare Workers</strong> — 排行榜服务器托管 (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare 隐私政策</a>)</li>
+  <li><strong>Apple App Store / Google Play</strong> — 处理应用内购买</li>
+  <li><strong>Google Fonts</strong> — 下载界面字体(此过程中您的 IP 地址可能会传给 Google)</li>
 </ul>
+<p>我们不会出售您的信息,除提供上述服务外不会向第三方提供。本应用不使用 Apple Game Center 或 Google Play 游戏服务。</p>
 
 <h2>6. 用户权利</h2>
 <ul>
-  <li>删除应用即可立即清除所有本地数据</li>
-  <li>在 iOS 设置中拒绝广告追踪</li>
-  <li>请求删除昵称(通过下方联系邮箱)</li>
+  <li><strong>删除设备数据:</strong>卸载应用即可立即清除设备上保存的所有数据。</li>
+  <li><strong>删除排行记录:</strong>请发邮件至下方地址。由于没有账户,昵称是唯一的识别方式,请注明<em>昵称以及大致的登记日期和分数</em>,我们将删除相应记录。</li>
+  <li><strong>iOS 拒绝广告跟踪:</strong>设置 › 隐私与安全性 › 跟踪,关闭本应用的跟踪权限。</li>
+  <li><strong>Android 广告 ID:</strong>设置 › 隐私(或 Google) › 广告,删除或重置广告 ID。</li>
   <li>联系我们咨询隐私问题</li>
 </ul>
 
@@ -259,7 +304,7 @@ small { color: #888; }
 <p>本政策的变更将在此页面公告,重大变更会在应用内通知。</p>
 
 <h2>9. 联系我们</h2>
-<p>关于本政策的咨询: <a href="mailto:fly2xo@gmail.com">fly2xo@gmail.com</a></p>
+<p>咨询、删除请求及不当昵称举报: <a href="mailto:fly2xo@gmail.com">fly2xo@gmail.com</a></p>
 </section>
 
 </body>
