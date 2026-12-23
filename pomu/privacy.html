@@ -36,7 +36,7 @@ ul { padding-left: 20px; }
 <!-- =========== ENGLISH =========== -->
 <section id="en">
 <h1>Privacy Policy — pomu</h1>
-<p><small>Last updated: 2026-05-07</small></p>
+<p><small>Last updated: 2026-12-23</small></p>
 
 <p>pomu is a tiny-habit app where your iPhone becomes a small living pet. We designed it to be quiet, gentle, and as private as possible. This policy explains what data the app uses and what it does not.</p>
 
@@ -50,6 +50,7 @@ ul { padding-left: 20px; }
   <tr><td>Habit log entries (kind + timestamp)</td><td>On-device (SwiftData)</td><td>To compute streaks and recap</td></tr>
   <tr><td>Goal configuration</td><td>On-device (SwiftData)</td><td>To define your daily target</td></tr>
   <tr><td>Theme preference</td><td>On-device (UserDefaults)</td><td>To match your light/dark setting</td></tr>
+  <tr><td>Home and work pins (coordinates), only if you set them</td><td>On-device (UserDefaults)</td><td>To notice when you arrive and suggest a small habit</td></tr>
   <tr><td>Subscription state (pomu Pro on/off)</td><td>On-device (UserDefaults) + Apple StoreKit</td><td>To unlock Pro features you bought</td></tr>
 </table>
 <p>Everything in the table above lives only on your device. Uninstalling pomu deletes all of it.</p>
@@ -58,13 +59,20 @@ ul { padding-left: 20px; }
 <p>pomu Pro can sync your pet and habit log between your iPhone, iPad, and Apple Watch using your private iCloud account. Sync is end-to-end via Apple's CloudKit. We do not have a server, and we never see this data. You can turn iCloud off in System Settings.</p>
 
 <h2>4. Notifications</h2>
-<p>pomu schedules at most one local notification per day (around 21:00) to invite you to look at your "tonight's tiny wins" recap. Notifications are entirely local — no push tokens leave your device.</p>
+<p>pomu schedules at most one local notification per day (around 21:00) to invite you to look at your "tonight's tiny wins" recap. If you set up home or work pins and allow it, pomu also sends a local notification when you arrive there (see section 6). Notifications are entirely local — no push tokens leave your device.</p>
 
 <h2>5. Action Button, Live Activity, Widgets</h2>
 <p>When you bind pomu's shortcut to the Action Button, pressing it records one habit on-device. The Live Activity briefly shows a small celebration in the Dynamic Island and ends within 30 seconds. Widgets read a small snapshot from the App Group on-device. No data is sent anywhere.</p>
 
 <h2>6. Location (optional, off by default)</h2>
-<p>If you opt in, pomu can use your "When In Use" location to suggest a habit when you arrive home or work. The location is processed momentarily on your device and is never stored, never persisted, and never sent to us or to anyone. You can disable it in System Settings → pomu → Location.</p>
+<p>pomu uses location only if you choose to pin your home or work in Settings → Set home &amp; work.</p>
+<ul>
+  <li><strong>When you pin a place</strong> ("While Using the App" permission): pomu reads your current location once and saves the coordinates of that pin.</li>
+  <li><strong>Where the pins are kept:</strong> only in pomu's settings storage on your device. They are not part of pomu's iCloud sync and are not shared with the widgets or Apple Watch. If you back up your device with iCloud or a computer, your own backup may include them, like other app data.</li>
+  <li><strong>What the "Always" permission is for:</strong> only to let iOS tell pomu, even when the app is closed, that you have arrived near a pinned place, so pomu can show a local notification suggesting a small habit. pomu does not record your movements or keep a location history. Without "Always", you can still save pins, but arrival notifications will not come.</li>
+  <li><strong>Not sent to a server:</strong> pomu has no server and never sends your location or pins to us or to third parties. They are not used for ads or tracking.</li>
+  <li><strong>How to turn it off or delete it:</strong> Settings → Set home &amp; work → Clear all places deletes both pins and stops arrival detection. You can also change or turn off the permission in System Settings → pomu → Location.</li>
+</ul>
 
 <h2>7. Audio routes (AirPods)</h2>
 <p>pomu may inspect the audio route metadata (e.g., whether AirPods are connected) to suggest an "ear rest" after long listening sessions. This metadata stays on your device and is not stored or transmitted. pomu never records audio.</p>
@@ -76,7 +84,7 @@ ul { padding-left: 20px; }
 <p>pomu is suitable for ages 4+. We do not knowingly collect data from anyone of any age, since we collect no personal data at all.</p>
 
 <h2>10. Your rights</h2>
-<p>You can erase all pomu data at any time: Settings → Start over. Or simply uninstall the app. Because everything is on-device, there is no separate request you need to send us.</p>
+<p>You can erase your pet, habit log, and goals at any time: Settings → Start over. Home and work pins are deleted separately: Settings → Set home &amp; work → Clear all places. Or simply uninstall the app to remove everything stored on the device. Because everything is on-device, there is no separate request you need to send us.</p>
 
 <h2>11. Changes to this policy</h2>
 <p>If we change this policy, we will update the "Last updated" date above and post the new version at <a href="https://blue-code.github.io/legal/pomu/privacy.html">blue-code.github.io/legal/pomu/privacy.html</a>.</p>
@@ -90,7 +98,7 @@ ul { padding-left: 20px; }
 <!-- =========== KOREAN =========== -->
 <section id="ko">
 <h1>개인정보처리방침 — pomu</h1>
-<p><small>최종 업데이트: 2026년 5월 7일</small></p>
+<p><small>최종 업데이트: 2026년 12월 23일</small></p>
 
 <p>pomu는 작은 습관을 다듬어 가는 앱이며, 아이폰을 작은 펫처럼 만드는 컨셉입니다. 조용하고 부담 없이, 그리고 최대한 사적으로 동작하도록 설계했습니다. 본 방침은 앱이 어떤 데이터를 사용하고 어떤 데이터를 사용하지 않는지를 설명합니다.</p>
 
@@ -104,6 +112,7 @@ ul { padding-left: 20px; }
   <tr><td>습관 기록(종류 + 시각)</td><td>기기 내(SwiftData)</td><td>연속·회고 계산</td></tr>
   <tr><td>목표 설정</td><td>기기 내(SwiftData)</td><td>하루 목표 산정</td></tr>
   <tr><td>테마 선호</td><td>기기 내(UserDefaults)</td><td>라이트·다크 매칭</td></tr>
+  <tr><td>집·회사 핀의 좌표(직접 지정한 경우에만)</td><td>기기 내(UserDefaults)</td><td>도착을 알아채고 작은 습관 권하기</td></tr>
   <tr><td>구독 상태(pomu Pro)</td><td>기기 내(UserDefaults) + Apple StoreKit</td><td>구매한 기능 잠금 해제</td></tr>
 </table>
 <p>위 표의 모든 데이터는 사용자의 기기에만 존재하며, 앱을 삭제하시면 함께 삭제됩니다.</p>
@@ -112,13 +121,20 @@ ul { padding-left: 20px; }
 <p>pomu Pro는 iPhone·iPad·Apple Watch 간에 펫과 기록을 사용자의 개인 iCloud 계정으로 동기화할 수 있습니다. 동기화는 Apple의 CloudKit을 통해 이루어지며, 본 앱 운영자는 별도 서버를 운영하지 않으며 데이터를 열람할 수 없습니다. 시스템 설정에서 언제든 끌 수 있습니다.</p>
 
 <h2>4. 알림</h2>
-<p>pomu는 하루에 최대 1회(21시 전후) 로컬 알림을 예약하여 "오늘의 작은 일" 회고를 권합니다. 알림은 모두 로컬이며, 푸시 토큰이 기기 외부로 전송되지 않습니다.</p>
+<p>pomu는 하루에 최대 1회(21시 전후) 로컬 알림을 예약하여 "오늘의 작은 일" 회고를 권합니다. 집·회사 핀을 지정하고 권한을 허용한 경우에는 도착했을 때도 로컬 알림을 보냅니다(6항 참고). 알림은 모두 로컬이며, 푸시 토큰이 기기 외부로 전송되지 않습니다.</p>
 
 <h2>5. 액션 버튼·라이브 액티비티·위젯</h2>
 <p>액션 버튼에 pomu 단축어를 연결하면, 누를 때마다 기기 내에 습관 1건이 기록됩니다. Dynamic Island Live Activity는 30초 안에 종료되는 짧은 축하 표시이며, 위젯은 App Group에 있는 작은 스냅샷을 기기 내에서만 읽습니다. 외부로 전송되는 데이터는 없습니다.</p>
 
 <h2>6. 위치(선택, 기본 꺼짐)</h2>
-<p>옵트인할 경우 pomu는 "사용 중에만" 권한으로 집·회사 도착 시 가벼운 알림을 제안할 수 있습니다. 위치는 기기 내에서 즉시 처리되며 저장·전송하지 않습니다. 시스템 설정 → pomu → 위치에서 끌 수 있습니다.</p>
+<p>pomu는 설정 → "집·회사 지정"에서 집이나 회사를 직접 지정한 경우에만 위치를 사용합니다.</p>
+<ul>
+  <li><strong>장소를 지정할 때</strong>("앱을 사용하는 동안" 권한): 현재 위치를 한 번 읽어 그 장소의 좌표를 저장합니다.</li>
+  <li><strong>저장 위치:</strong> 좌표는 기기 안의 pomu 설정 저장소에만 저장됩니다. pomu의 iCloud 동기화 대상이 아니며, 위젯이나 Apple Watch로도 전달하지 않습니다. iCloud나 컴퓨터로 기기를 백업하면 다른 앱 데이터처럼 이용자 본인의 백업에 포함될 수 있습니다.</li>
+  <li><strong>"항상" 권한을 쓰는 이유:</strong> 앱이 닫혀 있어도 지정한 장소 근처에 도착했음을 iOS가 pomu에 알려 주어, 작은 습관을 권하는 로컬 알림을 띄우기 위해서만 사용합니다. 이동 경로나 위치 이력은 기록하지 않습니다. "항상"을 허용하지 않아도 장소는 저장할 수 있지만 도착 알림은 오지 않습니다.</li>
+  <li><strong>서버로 보내지 않습니다:</strong> pomu는 서버를 운영하지 않으며, 위치와 좌표를 운영자나 제3자에게 전송하지 않습니다. 광고나 추적에도 사용하지 않습니다.</li>
+  <li><strong>끄기와 삭제:</strong> 설정 → "집·회사 지정" → "장소 모두 삭제"를 누르면 두 좌표가 지워지고 도착 감지도 멈춥니다. 권한은 시스템 설정 → pomu → 위치에서 바꾸거나 끌 수 있습니다.</li>
+</ul>
 
 <h2>7. 오디오 경로(AirPods)</h2>
 <p>장시간 청취 후 "귀 휴식"을 제안하기 위해 오디오 출력 경로 메타데이터(예: AirPods 연결 여부)를 참조할 수 있습니다. 이 메타데이터는 기기 외부로 나가지 않으며, pomu는 오디오를 녹음하지 않습니다.</p>
@@ -130,7 +146,7 @@ ul { padding-left: 20px; }
 <p>pomu는 4세 이상 사용 가능 등급입니다. 어떤 연령대에서도 개인 정보를 수집하지 않습니다.</p>
 
 <h2>10. 이용자 권리</h2>
-<p>설정 → "처음부터 다시"에서 모든 데이터를 즉시 지울 수 있습니다. 또는 앱을 삭제하시면 모든 기록이 함께 사라집니다. 모든 데이터가 기기 내에 있기 때문에 별도의 요청을 보내실 필요가 없습니다.</p>
+<p>설정 → "처음부터 다시"에서 펫·습관 기록·목표를 즉시 지울 수 있습니다. 집·회사 좌표는 설정 → "집·회사 지정" → "장소 모두 삭제"에서 따로 지웁니다. 또는 앱을 삭제하시면 기기에 저장된 모든 데이터가 함께 사라집니다. 모든 데이터가 기기 내에 있기 때문에 별도의 요청을 보내실 필요가 없습니다.</p>
 
 <h2>11. 정책 변경</h2>
 <p>본 정책 변경 시 위 "최종 업데이트" 일자를 갱신하고 <a href="https://blue-code.github.io/legal/pomu/privacy.html">blue-code.github.io/legal/pomu/privacy.html</a>에 게시합니다.</p>
@@ -144,7 +160,7 @@ ul { padding-left: 20px; }
 <!-- =========== JAPANESE =========== -->
 <section id="ja">
 <h1>プライバシーポリシー — pomu</h1>
-<p><small>最終更新: 2026年5月7日</small></p>
+<p><small>最終更新: 2026年12月23日</small></p>
 
 <p>pomu はちいさな習慣を支えるアプリで、iPhone がそのまま小さなあいぼうデバイスになる体験を目指しています。静かに、やさしく、そしてできるだけプライベートに動くよう設計しました。本ポリシーでは、本アプリが扱うデータと扱わないデータを説明します。</p>
 
@@ -158,6 +174,7 @@ ul { padding-left: 20px; }
   <tr><td>習慣記録(種類 + 時刻)</td><td>端末内(SwiftData)</td><td>連続日数・振り返り計算</td></tr>
   <tr><td>目標設定</td><td>端末内(SwiftData)</td><td>1日の目安の設定</td></tr>
   <tr><td>テーマ設定</td><td>端末内(UserDefaults)</td><td>ライト/ダーク表示</td></tr>
+  <tr><td>自宅・職場のピンの座標(ご自身で登録した場合のみ)</td><td>端末内(UserDefaults)</td><td>到着に気づき、小さな習慣を提案するため</td></tr>
   <tr><td>サブスク状態(pomu Pro)</td><td>端末内 + Apple StoreKit</td><td>購入機能の有効化</td></tr>
 </table>
 
@@ -165,13 +182,20 @@ ul { padding-left: 20px; }
 <p>pomu Pro は iPhone・iPad・Apple Watch 間で、あいぼうと記録をユーザー個人の iCloud アカウントを通じて同期できます。同期は Apple の CloudKit で行われ、本アプリ提供者はサーバーを運用せず、データを閲覧することはできません。</p>
 
 <h2>4. 通知</h2>
-<p>pomu は1日に最大1件(21時頃)のローカル通知をスケジュールします。プッシュトークンは端末外に送信されません。</p>
+<p>pomu は1日に最大1件(21時頃)の振り返りのローカル通知をスケジュールします。自宅・職場のピンを登録し、許可した場合は、到着時にもローカル通知をお送りします(第6項参照)。プッシュトークンは端末外に送信されません。</p>
 
 <h2>5. アクションボタン・Live Activity・ウィジェット</h2>
 <p>アクションボタンに pomu のショートカットを割り当てると、押すたびに習慣1件が端末内に記録されます。Dynamic Island の Live Activity は30秒以内に終了する短い演出で、ウィジェットは App Group のスナップショットを端末内のみで読み取ります。外部送信されるデータはありません。</p>
 
 <h2>6. 位置情報(任意、初期は無効)</h2>
-<p>有効にした場合のみ、「使用中のみ」の位置情報で、自宅・職場到着時にやさしい提案を行えます。位置情報は端末内で即時に処理され、保存・送信しません。設定 → pomu → 位置情報 で無効化できます。</p>
+<p>pomu が位置情報を使うのは、設定 →「自宅・職場を登録」でご自身が自宅または職場を登録した場合のみです。</p>
+<ul>
+  <li><strong>場所を登録するとき</strong>(「アプリの使用中」の許可):現在地を一度だけ読み取り、その場所の座標を保存します。</li>
+  <li><strong>保存先:</strong>座標は端末内の pomu の設定領域にのみ保存されます。pomu の iCloud 同期の対象ではなく、ウィジェットや Apple Watch にも渡しません。iCloud やコンピュータで端末をバックアップしている場合は、他のアプリのデータと同様に、ご自身のバックアップに含まれることがあります。</li>
+  <li><strong>「常に」の許可を使う目的:</strong>アプリを閉じているときでも、登録した場所の近くに到着したことを iOS が pomu に知らせ、小さな習慣を提案するローカル通知を表示するためだけに使います。移動の記録や位置情報の履歴は残しません。「常に」を許可しなくても場所は登録できますが、到着時の通知は届きません。</li>
+  <li><strong>サーバーには送信しません:</strong>pomu はサーバーを運用しておらず、位置情報や座標を提供者や第三者に送信しません。広告やトラッキングにも使用しません。</li>
+  <li><strong>停止と削除:</strong>設定 →「自宅・職場を登録」→「すべて削除」で両方の座標が消去され、到着の検知も止まります。許可は、システムの設定 → pomu → 位置情報 で変更または無効化できます。</li>
+</ul>
 
 <h2>7. オーディオ経路(AirPods)</h2>
 <p>長時間の再生後に「耳の休憩」を提案するため、オーディオ出力経路のメタデータ(AirPodsの接続有無 など)を参照することがあります。端末外に出ません。録音はしません。</p>
@@ -183,7 +207,7 @@ ul { padding-left: 20px; }
 <p>pomu は 4+ 対象です。年齢を問わず個人情報を収集しません。</p>
 
 <h2>10. ユーザーの権利</h2>
-<p>設定 →「最初からやり直す」で全データを即時消去できます。アプリを削除しても同様です。</p>
+<p>設定 →「最初からやり直す」で、あいぼう・習慣記録・目標を即時消去できます。自宅・職場の座標は、設定 →「自宅・職場を登録」→「すべて削除」で別途消去します。アプリを削除すると、端末内のデータはすべて消えます。</p>
 
 <h2>11. ポリシーの変更</h2>
 <p>変更時は「最終更新」を更新して掲載します。</p>
@@ -197,7 +221,7 @@ ul { padding-left: 20px; }
 <!-- =========== CHINESE (Simplified) =========== -->
 <section id="zh">
 <h1>隐私政策 — pomu</h1>
-<p><small>最后更新:2026年5月7日</small></p>
+<p><small>最后更新:2026年12月23日</small></p>
 
 <p>pomu 是一款小习惯小伙伴 App,让你的 iPhone 像一只活的小宠物。我们将其设计得安静、温柔且尽量私密。本政策说明本 App 使用与不使用哪些数据。</p>
 
@@ -211,6 +235,7 @@ ul { padding-left: 20px; }
   <tr><td>习惯记录(类型+时间)</td><td>本机(SwiftData)</td><td>计算连续与回顾</td></tr>
   <tr><td>目标设置</td><td>本机(SwiftData)</td><td>每日目标</td></tr>
   <tr><td>主题偏好</td><td>本机(UserDefaults)</td><td>浅色/深色匹配</td></tr>
+  <tr><td>家和公司标记的坐标(仅在你自行设置时)</td><td>本机(UserDefaults)</td><td>察觉你已到达,并建议一个小习惯</td></tr>
   <tr><td>订阅状态(pomu Pro)</td><td>本机 + Apple StoreKit</td><td>解锁已购功能</td></tr>
 </table>
 
@@ -218,13 +243,20 @@ ul { padding-left: 20px; }
 <p>pomu Pro 可通过你的 iCloud 账号在 iPhone、iPad、Apple Watch 之间同步伙伴与记录。同步通过 Apple 的 CloudKit 完成,本 App 提供者不运行服务器,无法访问这些数据。</p>
 
 <h2>4. 通知</h2>
-<p>pomu 每天最多在 21:00 左右安排一次本地通知,邀请你查看「今晚的小行动」回顾。所有通知都在本地完成,推送令牌不会离开设备。</p>
+<p>pomu 每天最多在 21:00 左右安排一次本地通知,邀请你查看「今晚的小行动」回顾。如果你设置了家或公司的标记并授予权限,到达时也会发送本地通知(见第 6 条)。所有通知都在本地完成,推送令牌不会离开设备。</p>
 
 <h2>5. 操作按钮、灵动岛、小组件</h2>
 <p>当你将 pomu 快捷指令绑定到操作按钮时,按下会在本机记录一次习惯。灵动岛 Live Activity 是 30 秒内结束的简短庆祝。小组件仅从设备内 App Group 读取一份小快照。无任何数据上传。</p>
 
 <h2>6. 位置(可选,默认关闭)</h2>
-<p>仅当你开启时,pomu 才会以「仅在使用期间」权限,在到达家或公司时提出温和提醒。位置仅在设备内即时处理,不存储不传输。可在系统设置中关闭。</p>
+<p>只有当你在「设置 → 设置家·公司」中自行标记家或公司时,pomu 才会使用位置。</p>
+<ul>
+  <li><strong>标记地点时</strong>(「使用 App 期间」权限):读取一次当前位置,并保存该地点的坐标。</li>
+  <li><strong>存储位置:</strong>坐标仅保存在你设备上的 pomu 设置存储中,不属于 pomu 的 iCloud 同步内容,也不会传给小组件或 Apple Watch。如果你使用 iCloud 或电脑备份设备,它们可能会像其他 App 数据一样包含在你自己的备份中。</li>
+  <li><strong>「始终」权限的用途:</strong>仅用于在 App 关闭时,由 iOS 告知 pomu 你已到达所标记地点附近,从而显示一条建议小习惯的本地通知。pomu 不记录你的行踪,也不保留位置历史。不允许「始终」也可以保存地点,但不会收到到达通知。</li>
+  <li><strong>不会发送到服务器:</strong>pomu 不运行服务器,不会将位置或坐标发送给我们或第三方,也不会用于广告或追踪。</li>
+  <li><strong>关闭与删除:</strong>在「设置 → 设置家·公司 → 全部清除」中可删除两个坐标并停止到达检测。你也可以在系统设置 → pomu → 位置中更改或关闭权限。</li>
+</ul>
 
 <h2>7. 音频路由(AirPods)</h2>
 <p>为了在长时间聆听后提示「让耳朵休息」,可能查看音频输出路由的元数据(如 AirPods 是否连接)。这些信息不会离开设备。pomu 不录音。</p>
@@ -236,7 +268,7 @@ ul { padding-left: 20px; }
 <p>pomu 适合 4+ 用户。我们不收集任何年龄段用户的个人信息。</p>
 
 <h2>10. 用户权利</h2>
-<p>「设置 → 从头开始」可立即清除全部数据,卸载本 App 同样会清除。</p>
+<p>「设置 → 从头开始」可立即清除伙伴、习惯记录和目标。家和公司的坐标需在「设置 → 设置家·公司 → 全部清除」中单独删除。卸载本 App 会清除设备上保存的全部数据。</p>
 
 <h2>11. 政策变更</h2>
 <p>政策变更时将更新页面顶部的「最后更新」日期。</p>
