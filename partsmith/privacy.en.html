@@ -28,7 +28,9 @@ small { color: #888; }
 <p>None. There is no sign-up, login, analytics or advertising.</p>
 
 <h2>2. Design files</h2>
-<p>The app reads and writes only the files you save, open or export (.partsmith, STL, 3MF) on your own PC. It never uploads them.</p>
+<p>The app reads and writes the files you save, open or export (.partsmith, STL, 3MF) on your own PC. When you make tool pockets, it also reads the photo you choose (JPG, PNG or HEIC). It never uploads these files.</p>
+<p>The photo is processed on this PC only. It is never uploaded or stored in your design. A HEIC photo is copied to a temporary folder on this PC while it is converted, and the copy is deleted when the conversion finishes or fails. If the app or the PC is shut down forcibly during the conversion, the copy may remain in the temporary folder. Only the outlines, names and sizes of the tools stay in the design. If you use an AI client or the in-app chat, they can be sent as part of the design (sections 5 and 6).</p>
+<p>When you use "Open in slicer", the app looks for slicers installed on this PC, saves the exported file to Documents\Partsmith and opens it in that slicer. Information about the slicers it finds is not sent to the developer. If an AI client or the in-app chat runs this feature, the names of the slicers found and the path of the saved file are passed to that AI. The printer you pick is stored in the app settings.</p>
 
 <h2>3. Network use</h2>
 <p>The app contacts the Microsoft Store service to check and purchase the paid add-on (Partsmith Pro). Payment and account data are handled by Microsoft; the developer does not receive them. <a href="https://privacy.microsoft.com">Microsoft Privacy Statement</a> Only when you use the in-app AI chat does the app contact the Anthropic API (api.anthropic.com) (section 6).</p>
@@ -46,6 +48,6 @@ small { color: #888; }
 <p>Developer: Blue Code (publisher: 수카버스)<br>Email: digimaru@gmail.com<br>Microsoft Store ID: 9NZ7VDPNWSQ8</p>
 
 <p><a href="./index.html">&larr; Partsmith</a></p>
-<p><small>Effective: 2026-10-08 · Updated: 2026-11-19 (in-app AI chat added)</small></p>
+<p><small>Effective: 2026-10-08 · Updated: 2026-12-23 (tool pockets from photos and Open in slicer added)</small></p>
 </body>
 </html>
