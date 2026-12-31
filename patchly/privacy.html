@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Patchly 개인정보 처리방침 / Privacy Policy</title>
-<meta name="description" content="Patchly는 개인정보를 수집하지 않습니다. 설치 프로그램 점검은 PC 안에서만 이뤄집니다.">
+<meta name="description" content="Patchly는 개인정보를 수집하지 않습니다. 설치 프로그램과 열린 포트 점검은 PC 안에서만 이뤄집니다.">
 <link rel="canonical" href="https://blue-code.github.io/legal/patchly/privacy.html">
 <style>
 :root { color-scheme: light dark; --accent: #2563EB; --line: #8884; --bg: #F8FAFC; --fg: #0F172A; }
@@ -21,10 +21,10 @@ a { color: var(--accent); } .muted { opacity: .7; font-size: .9rem; }
 <p><a href="#ko">한국어</a> · <a href="#en">English</a></p>
 
 <h1 id="ko">Patchly 개인정보 처리방침</h1>
-<p class="muted">시행일: 2026년 12월 28일 · 운영: 수카버스</p>
+<p class="muted">시행일: 2026년 12월 31일 · 운영: 수카버스</p>
 
 <h2>1. 요약</h2>
-<p>Patchly는 개인정보를 수집하거나 운영자에게 보내지 않습니다. 설치된 프로그램 점검은 이용자의 PC 안에서만 이뤄지고, 계정이나 가입이 필요 없습니다.</p>
+<p>Patchly는 개인정보를 수집하거나 운영자에게 보내지 않습니다. 설치된 프로그램, 방화벽 상태, 열린 포트 점검은 이용자의 PC 안에서만 이뤄지고, 계정이나 가입이 필요 없습니다.</p>
 
 <h2>2. PC 안에서만 처리하는 정보</h2>
 <ul>
@@ -32,21 +32,28 @@ a { color: var(--accent); } .muted { opacity: .7; font-size: .9rem; }
 <li>앱 설정(자동 업데이트 켜짐/꺼짐)</li>
 <li>업데이트 기록(업데이트를 시도한 프로그램, 이전 버전과 목표 버전, 결과, 시각, 자동 여부)</li>
 <li>마지막으로 내려받은 공개 취약점 목록</li>
+<li>설치된 프로그램의 설치 폴더. 포트를 연 프로그램과 이어 보는 데만 쓰고 저장하지 않습니다.</li>
+<li>Windows 방화벽이 켜져 있는지와 방화벽을 맡은 보안 프로그램의 이름. 읽기만 하며 저장하지 않습니다.</li>
+<li>열린 포트의 번호와 주소, 그 포트를 연 프로그램의 이름, 경로, 만든 회사, Windows 서비스 이름. 읽기만 하며 목록 전체를 파일로 저장하지 않습니다.</li>
+<li>Pro를 쓰는 경우, 새로 열린 포트를 알아보기 위한 기록(프로그램 이름, 포트 번호, 처음 본 시각)</li>
+<li>Pro를 구매했는지 마지막으로 확인한 결과. 인터넷이 없을 때도 Pro를 쓸 수 있게 이용자의 Windows 계정으로 암호화해 저장합니다.</li>
 <li>앱에 오류가 났을 때의 오류 기록</li>
 </ul>
 <p>설정과 기록은 이용자 PC의 앱 데이터 폴더에만 저장되며 운영자나 제3자에게 전송되지 않습니다. 앱을 제거하면 함께 삭제됩니다.</p>
 
 <h2>3. 수집하지 않는 정보</h2>
-<p>이름, 이메일, 계정, 위치, 기기 식별자, 설치된 프로그램 목록을 수집하지 않습니다. 광고나 사용 분석 도구를 쓰지 않습니다.</p>
+<p>이름, 이메일, 계정, 위치, 기기 식별자, 설치된 프로그램 목록, 열린 포트 목록, 방화벽 상태를 수집하지 않습니다. 광고나 사용 분석 도구를 쓰지 않습니다.</p>
 
 <h2>4. 앱의 인터넷 사용</h2>
 <p>앱은 공개된 취약점 목록 파일(JSON) 하나를 GitHub(raw.githubusercontent.com)에서 내려받습니다. 앱을 열 때, "다시 점검"을 누를 때, 앱이 열려 있는 동안 약 6시간마다 내려받습니다. 이 요청에 설치된 프로그램이나 PC에 관한 정보를 담지 않습니다. 다만 일반적인 인터넷 요청처럼 GitHub가 접속 IP 주소 같은 기술 기록을 남길 수 있으며, 이는 GitHub의 정책을 따릅니다.</p>
+<p>앱은 Pro를 구매했는지와 가격을 확인하려고 PC에 있는 Microsoft Store 기능에 묻습니다. 이때 설치된 프로그램이나 포트 정보를 넘기지 않습니다.</p>
 
 <h2>5. 프로그램을 업데이트할 때</h2>
 <p>이용자가 업데이트를 확인하거나 자동 업데이트를 켜 두면, 앱은 PC에 있는 Windows 패키지 관리자(winget)를 실행하고 업데이트할 프로그램의 이름표(패키지 ID)를 넘깁니다. winget은 Microsoft의 프로그램으로, 프로그램 정보를 찾고 설치 파일을 받기 위해 Microsoft와 각 프로그램 제공자의 서버에 접속하며, Windows의 개인정보 설정에 따라 사용·진단 정보를 Microsoft에 보낼 수 있습니다. winget이 쓰는 저장소는 약관에 따라 PC의 국가·지역 정보를 받을 수 있습니다. 이런 처리는 Microsoft와 각 프로그램 제공자의 정책을 따릅니다.</p>
 
 <h2>6. Microsoft Store</h2>
 <p>Microsoft Store는 자체 정책에 따라 설치 수와 앱 오류 통계를 모아 운영자에게 보여 줄 수 있습니다. 앱이 따로 보내는 것이 아니며, 이 앱은 그 통계로 이용자를 알아보려 하지 않습니다.</p>
+<p>Pro 결제와 구매 기록은 Microsoft Store가 처리하며 Microsoft의 정책을 따릅니다. 앱은 결제 수단이나 Microsoft 계정 정보를 받지 않습니다. Microsoft는 판매 통계를 운영자에게 보여 줄 수 있습니다.</p>
 
 <h2>7. 아동</h2>
 <p>앱은 아동을 대상으로 하지 않으며 누구의 개인정보도 수집하지 않습니다.</p>
@@ -60,10 +67,10 @@ a { color: var(--accent); } .muted { opacity: .7; font-size: .9rem; }
 <hr>
 <div lang="en">
 <h1 id="en">Patchly Privacy Policy</h1>
-<p class="muted">Effective date: December 28, 2026 · Operator: Sukhaverse (수카버스)</p>
+<p class="muted">Effective date: December 31, 2026 · Operator: Sukhaverse (수카버스)</p>
 
 <h2>1. Summary</h2>
-<p>Patchly does not collect personal information or send it to us. Your installed programs are checked only on your PC, and no account is needed.</p>
+<p>Patchly does not collect personal information or send it to us. Your installed programs, firewall state and open ports are checked only on your PC, and no account is needed.</p>
 
 <h2>2. Information handled only on your PC</h2>
 <ul>
@@ -71,21 +78,28 @@ a { color: var(--accent); } .muted { opacity: .7; font-size: .9rem; }
 <li>App setting (automatic updates on or off)</li>
 <li>Update history (the program, previous and target versions, result, time, and whether it was automatic)</li>
 <li>The last public vulnerability list that was downloaded</li>
+<li>The install folders of installed programs, used only to link a program to the ports it opened. Not saved.</li>
+<li>Whether Windows Firewall is on, and the name of the security program that manages the firewall. Read only, not saved.</li>
+<li>The numbers and addresses of open ports, and the name, path, publisher and Windows service names of the programs that opened them. Read only; the full list is not saved to a file.</li>
+<li>If you use Pro, a record used to notice newly opened ports (program name, port number and the time it was first seen)</li>
+<li>The last confirmed answer on whether you own Pro, encrypted with your Windows account so that Pro works offline</li>
 <li>An error log if the app runs into a problem</li>
 </ul>
 <p>The setting and logs are stored only in the app's data folder on your PC and are not sent to us or to third parties. They are deleted when you uninstall the app.</p>
 
 <h2>3. Information we do not collect</h2>
-<p>We do not collect your name, email address, account, location, device identifiers or list of installed programs. The app has no ads or usage analytics.</p>
+<p>We do not collect your name, email address, account, location, device identifiers, list of installed programs, list of open ports or firewall state. The app has no ads or usage analytics.</p>
 
 <h2>4. The app's own internet use</h2>
 <p>The app downloads one public vulnerability list (JSON) from GitHub (raw.githubusercontent.com). It does so when you open the app, when you select "Scan again", and about every 6 hours while the app is open. The request contains no information about your installed programs or your PC. As with any internet request, GitHub may log technical data such as your IP address under its own policy.</p>
+<p>The app asks the Microsoft Store component on your PC whether you own Pro and what it costs. It passes no information about your installed programs or ports.</p>
 
 <h2>5. When a program is updated</h2>
 <p>When you confirm an update, or have turned on automatic updates, the app starts Windows Package Manager (winget) on your PC and passes it the package ID of the program to update. winget is Microsoft software. It connects to servers of Microsoft and the program's publisher to find and download the update, and it may send usage and diagnostic data to Microsoft depending on your Windows privacy settings. A source that winget uses may receive your PC's country or region under that source's terms. This is governed by the policies of Microsoft and the program's publisher.</p>
 
 <h2>6. Microsoft Store</h2>
 <p>Under its own policy, Microsoft Store may collect install counts and app error statistics and show them to us. The app does not send these itself, and we do not use them to identify you.</p>
+<p>Microsoft Store handles Pro payments and purchase records under Microsoft's policies. The app does not receive your payment method or Microsoft account details. Microsoft may show us sales statistics.</p>
 
 <h2>7. Children</h2>
 <p>The app is not directed at children and does not collect anyone's personal information.</p>
