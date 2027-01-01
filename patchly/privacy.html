@@ -21,7 +21,7 @@ a { color: var(--accent); } .muted { opacity: .7; font-size: .9rem; }
 <p><a href="#ko">한국어</a> · <a href="#en">English</a></p>
 
 <h1 id="ko">Patchly 개인정보 처리방침</h1>
-<p class="muted">시행일: 2026년 12월 31일 · 운영: 수카버스</p>
+<p class="muted">시행일: 2027년 1월 1일 · 운영: 수카버스</p>
 
 <h2>1. 요약</h2>
 <p>Patchly는 개인정보를 수집하거나 운영자에게 보내지 않습니다. 설치된 프로그램, 방화벽 상태, 열린 포트 점검은 이용자의 PC 안에서만 이뤄지고, 계정이나 가입이 필요 없습니다.</p>
@@ -29,13 +29,14 @@ a { color: var(--accent); } .muted { opacity: .7; font-size: .9rem; }
 <h2>2. PC 안에서만 처리하는 정보</h2>
 <ul>
 <li>설치된 프로그램의 이름, 버전, 게시자. Windows의 "프로그램 제거" 목록에서 읽기만 하며, 목록 전체를 파일로 저장하지 않습니다.</li>
-<li>앱 설정(자동 업데이트 켜짐/꺼짐)</li>
+<li>앱 설정(자동 업데이트 켜짐/꺼짐, 1.2부터는 "앱을 닫아도 지켜보기" 켜짐/꺼짐도)</li>
 <li>업데이트 기록(업데이트를 시도한 프로그램, 이전 버전과 목표 버전, 결과, 시각, 자동 여부)</li>
 <li>마지막으로 내려받은 공개 취약점 목록</li>
 <li>설치된 프로그램의 설치 폴더. 포트를 연 프로그램과 이어 보는 데만 쓰고 저장하지 않습니다.</li>
 <li>Windows 방화벽이 켜져 있는지와 방화벽을 맡은 보안 프로그램의 이름. 읽기만 하며 저장하지 않습니다.</li>
 <li>열린 포트의 번호와 주소, 그 포트를 연 프로그램의 이름, 경로, 만든 회사, Windows 서비스 이름. 읽기만 하며 목록 전체를 파일로 저장하지 않습니다.</li>
 <li>Pro를 쓰는 경우, 새로 열린 포트를 알아보기 위한 기록(프로그램 이름, 포트 번호, 처음 본 시각)</li>
+<li>1.2부터 Pro에서 "앱을 닫아도 지켜보기"를 켠 경우, 같은 위험을 다시 알리지 않기 위한 기록(이미 알렸거나 화면에서 본 취약점의 제품 이름표와 CVE 번호, 앱을 닫은 동안의 마지막 점검 시각)</li>
 <li>Pro를 구매했는지 마지막으로 확인한 결과. 인터넷이 없을 때도 Pro를 쓸 수 있게 이용자의 Windows 계정으로 암호화해 저장합니다.</li>
 <li>앱에 오류가 났을 때의 오류 기록</li>
 </ul>
@@ -47,6 +48,8 @@ a { color: var(--accent); } .muted { opacity: .7; font-size: .9rem; }
 <h2>4. 앱의 인터넷 사용</h2>
 <p>앱은 공개된 취약점 목록 파일(JSON) 하나를 GitHub(raw.githubusercontent.com)에서 내려받습니다. 앱을 열 때, "다시 점검"을 누를 때, 앱이 열려 있는 동안 약 6시간마다 내려받습니다. 이 요청에 설치된 프로그램이나 PC에 관한 정보를 담지 않습니다. 다만 일반적인 인터넷 요청처럼 GitHub가 접속 IP 주소 같은 기술 기록을 남길 수 있으며, 이는 GitHub의 정책을 따릅니다.</p>
 <p>앱은 Pro를 구매했는지와 가격을 확인하려고 PC에 있는 Microsoft Store 기능에 묻습니다. 이때 설치된 프로그램이나 포트 정보를 넘기지 않습니다.</p>
+<p>Patchly 1.2부터 Pro에 "앱을 닫아도 지켜보기"가 있습니다. 1.1과 그 이전 버전은 앱을 닫은 동안 점검하거나 인터넷에 접속하지 않습니다. 이 기능은 처음에는 꺼져 있습니다. 켜면 앱을 닫은 동안에도 Windows 백그라운드 작업이 하루 한 번 위의 공개 취약점 목록을 내려받아 PC 안에서 점검하고, 시작하기 전에 Pro를 구매했는지 위와 같은 방법으로 확인합니다. 내려받지 못한 날에는 몇 시간 뒤 다시 시도합니다. 언제든 끌 수 있고, 끄거나 앱을 제거하면 이 작업도 없어집니다.</p>
+<p>이 점검에서 새로 위험해진 프로그램을 찾으면 프로그램 이름과 버전을 Windows 알림으로 이 PC에 보여 줍니다. 알림은 PC 안에서 만들며 외부 알림 서버를 거치지 않습니다.</p>
 
 <h2>5. 프로그램을 업데이트할 때</h2>
 <p>이용자가 업데이트를 확인하거나 자동 업데이트를 켜 두면, 앱은 PC에 있는 Windows 패키지 관리자(winget)를 실행하고 업데이트할 프로그램의 이름표(패키지 ID)를 넘깁니다. winget은 Microsoft의 프로그램으로, 프로그램 정보를 찾고 설치 파일을 받기 위해 Microsoft와 각 프로그램 제공자의 서버에 접속하며, Windows의 개인정보 설정에 따라 사용·진단 정보를 Microsoft에 보낼 수 있습니다. winget이 쓰는 저장소는 약관에 따라 PC의 국가·지역 정보를 받을 수 있습니다. 이런 처리는 Microsoft와 각 프로그램 제공자의 정책을 따릅니다.</p>
@@ -67,7 +70,7 @@ a { color: var(--accent); } .muted { opacity: .7; font-size: .9rem; }
 <hr>
 <div lang="en">
 <h1 id="en">Patchly Privacy Policy</h1>
-<p class="muted">Effective date: December 31, 2026 · Operator: Sukhaverse (수카버스)</p>
+<p class="muted">Effective date: January 1, 2027 · Operator: Sukhaverse (수카버스)</p>
 
 <h2>1. Summary</h2>
 <p>Patchly does not collect personal information or send it to us. Your installed programs, firewall state and open ports are checked only on your PC, and no account is needed.</p>
@@ -75,13 +78,14 @@ a { color: var(--accent); } .muted { opacity: .7; font-size: .9rem; }
 <h2>2. Information handled only on your PC</h2>
 <ul>
 <li>Names, versions and publishers of installed programs. Patchly only reads them from the Windows "uninstall" list and does not save the full list to a file.</li>
-<li>App setting (automatic updates on or off)</li>
+<li>App settings (automatic updates on or off and, from version 1.2, "Watch while closed" on or off)</li>
 <li>Update history (the program, previous and target versions, result, time, and whether it was automatic)</li>
 <li>The last public vulnerability list that was downloaded</li>
 <li>The install folders of installed programs, used only to link a program to the ports it opened. Not saved.</li>
 <li>Whether Windows Firewall is on, and the name of the security program that manages the firewall. Read only, not saved.</li>
 <li>The numbers and addresses of open ports, and the name, path, publisher and Windows service names of the programs that opened them. Read only; the full list is not saved to a file.</li>
 <li>If you use Pro, a record used to notice newly opened ports (program name, port number and the time it was first seen)</li>
+<li>From version 1.2, if you turn on "Watch while closed" in Pro, a record used to avoid repeating the same alert (the product label and CVE ID of vulnerabilities already shown or notified, and the time of the last check while the app was closed)</li>
 <li>The last confirmed answer on whether you own Pro, encrypted with your Windows account so that Pro works offline</li>
 <li>An error log if the app runs into a problem</li>
 </ul>
@@ -93,6 +97,8 @@ a { color: var(--accent); } .muted { opacity: .7; font-size: .9rem; }
 <h2>4. The app's own internet use</h2>
 <p>The app downloads one public vulnerability list (JSON) from GitHub (raw.githubusercontent.com). It does so when you open the app, when you select "Scan again", and about every 6 hours while the app is open. The request contains no information about your installed programs or your PC. As with any internet request, GitHub may log technical data such as your IP address under its own policy.</p>
 <p>The app asks the Microsoft Store component on your PC whether you own Pro and what it costs. It passes no information about your installed programs or ports.</p>
+<p>From version 1.2, Pro includes "Watch while closed". Version 1.1 and earlier do not check anything or use the internet while the app is closed. This feature is off at first. If you turn it on, a Windows background task also downloads the public vulnerability list above once a day while the app is closed and checks it on your PC. Before it starts, it confirms whether you own Pro in the same way as above. If the download fails, it tries again a few hours later. You can turn it off at any time. Turning it off or uninstalling the app removes the task.</p>
+<p>If this check finds a program that is newly at risk, the program's name and version are shown on this PC in a Windows notification. The notification is created on your PC and does not pass through an external notification server.</p>
 
 <h2>5. When a program is updated</h2>
 <p>When you confirm an update, or have turned on automatic updates, the app starts Windows Package Manager (winget) on your PC and passes it the package ID of the program to update. winget is Microsoft software. It connects to servers of Microsoft and the program's publisher to find and download the update, and it may send usage and diagnostic data to Microsoft depending on your Windows privacy settings. A source that winget uses may receive your PC's country or region under that source's terms. This is governed by the policies of Microsoft and the program's publisher.</p>
